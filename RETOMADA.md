@@ -6,28 +6,28 @@ Finalidade: orientar manutenção e retomada do hub em uma leitura curta.
 
 ## Estado atual
 
-- Versão documental: 1.0.0, biblioteca publicada e integrações aplicadas.
+- Versão documental: 1.0.1, biblioteca validada; correção do ensaio CLI registrada. A revisão remota exata está no recibo externo da publicação.
 - Origem: plano aprovado pelo usuário em 03/12/2026; [F09](fontes/F09.md).
 - Concluído: conteúdo operacional, 20 testes, avaliação AC01–AC10, publicação privada de 69 arquivos e restauração do primeiro marco.
 - Primeira revisão publicada e conferida: `597a3677446810b5fcfc9355de0922aeaf6c0215`.
 - Integrações locais aplicadas e verificadas em 03/12/2026: protocolo global, guia Obsidian e links seletivos; rollback simulado com hashes.
 - Carregamento global comprovado em duas sessões novas: marcador, versão, caminho e sete passos.
-- Pendência: o CLI isolado recusou a leitura dos três documentos com `blocked by policy`. O acesso documental nesse isolamento não foi comprovado.
+- Pendência anterior encerrada: o CLI leu os três documentos em sandbox `read-only`, com seleção explícita do backend Windows já provisionado e transporte JSON que preserva Unicode. Conteúdo comparado integralmente, com normalização de quebras de linha e remoção de novas linhas finais; zero caracteres corrompidos. Ver [diagnóstico e aceite](evolucao/debug-cli-2026-12-03.md).
 - Lacunas históricas continuam em [fontes e cobertura](fontes/README.md).
 
-## Ficha ativa — HUB-DIAGNOSTICAR-LEITURA-CLI
+## Ficha encerrada — HUB-DIAGNOSTICAR-LEITURA-CLI
 
-**Resultado:** identificar uma rota autorizada para a leitura delimitada no CLI isolado, preservando as restrições do ambiente.
+**Resultado obtido:** rota de leitura delimitada validada em sessão nova, preservando o sandbox. O teste encontrou este identificador antes de seu encerramento; o histórico permanece no [ensaio original](evolucao/ensaio-codex-2026-12-03.md).
 
-1. Ler o [ensaio datado](evolucao/ensaio-codex-2026-12-03.md) e o resultado de política já registrado. Não repetir tentativas idênticas.
-2. Identificar a regra ou limitação por diagnóstico autorizado. Os logs atuais informam apenas `blocked by policy`.
-3. Quando uma rota aprovada permitir, ler somente navegação, início comum e este cartão em sessão nova; solicitar ficha, próxima ação e aceite.
-4. Registrar evidência em [validação](evolucao/validacao.md). Alteração de segurança ou ampliação de permissões exige decisão própria; não faz parte da publicação da biblioteca.
+1. Falha reproduzida; log confirmou zero arquivos de regras carregados.
+2. Seleção processual `windows.sandbox="elevated"`, já usada na configuração persistente e provisionada, permitiu as leituras mantendo `read-only`.
+3. O transporte direto corrompeu acentos. A representação JSON com escapes Unicode preservou o conteúdo sem alterar modo de linguagem.
+4. Três comandos retornaram com código zero; texto e hashes foram conferidos. Ficha, próximo passo e aceite foram interpretados corretamente. A configuração persistente e o protocolo global não foram editados nesta correção.
 
-**Aceite:** conteúdo dos três arquivos retornado e ficha, próxima ação e teste identificados, sem ler o mestre ou executar operações dos projetos. O carregamento do protocolo já foi comprovado; essa pendência é de leitura documental.
+**Aceite atendido em 03/12/2026:** três arquivos retornados com fidelidade textual e ficha, próxima ação e teste identificados, sem leitura do mestre ou operações dos projetos. Os registros distinguem tentativas recusadas de leitura aceita.
 
 **Se interromper:** conferir arquivos, saídas e estado remoto antes de repetir publicação ou alterações locais. Não assumir que ausência de recibo significa ausência de efeito.
 
-## Próxima ação após aceite
+## Estado de manutenção — HUB-MANUTENCAO-SOB-DEMANDA
 
-Encerrar esta pendência e seguir [manutenção](evolucao/manutencao.md) quando houver nova orientação, evidência ou correção. GitHub continua canônico; recibos e pacotes identificam a revisão exata sem inserir o hash de um commit dentro dele mesmo.
+Nenhuma correção do teste de leitura permanece aberta. Quando chegar nova orientação, evidência ou correção, seguir [manutenção](evolucao/manutencao.md): identificar o capítulo afetado, registrar origem e alcance, alterar a referência canônica, gerar mestre e conferir antes de publicar. Aceite da próxima mudança: conteúdo operacional rastreável, `check` aprovado e evidência da publicação correspondente. Não criar atualizações sem fato novo. GitHub continua canônico; recibos e pacotes identificam a revisão exata sem inserir o hash de um commit dentro dele mesmo.

@@ -1,6 +1,6 @@
 # Mapa de capacidades
 
-ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1.0.0. Estado: implementado, execução registrada separadamente. Origem: [F09](../fontes/F09.md).
+ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1.0.1. Estado: implementado, execução registrada separadamente. Origem: [F09](../fontes/F09.md).
 
 | Necessidade | Entrada canônica | Evidência de origem | Verificação |
 |---|---|---|---|
@@ -16,5 +16,6 @@ ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1
 | Entregar e encerrar | [M10](../metodos/10-encerrar.md) | F02, F06, F09 | AC05, AC08 |
 | Adaptar execução | [Perfil funcional](../perfil/perfil-funcional.md) | F05, F07, F12 | AC07 |
 | Reunir mestre e recuperar | [Manutenção](../evolucao/manutencao.md) | F01, F04, F09 | testes Python, AC10 |
+| Ler contexto em sessão CLI isolada no Windows | [Integração](integracao-codex-obsidian.md) | F09 e continuidade de 03/12/2026 | [Diagnóstico ENS-002](../evolucao/debug-cli-2026-12-03.md), três saídas comparadas |
 
 Os prompts e rubricas estão em [aceitação](../exemplos/07-aceitacao.md); resultados efetivamente obtidos ficam em [validação](../evolucao/validacao.md). Um vínculo nesta tabela expressa cobertura planejada, não aprovação automática do teste.

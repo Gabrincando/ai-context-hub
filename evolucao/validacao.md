@@ -1,6 +1,6 @@
 # Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca publicada e integrações aplicadas; leitura pelo CLI isolado parcialmente verificada. Origem: plano [F09](../fontes/F09.md).
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edições 1.0.0 e 1.0.1. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
 
 Os cenários estão definidos em [AC01–AC10](../exemplos/07-aceitacao.md). A definição de um teste não significa que ele foi executado. Resultados desta implantação serão registrados aqui após cada controle; recibos com revisão remota e hashes ficam fora do commit para evitar autorreferência.
 
@@ -13,7 +13,7 @@ Os cenários estão definidos em [AC01–AC10](../exemplos/07-aceitacao.md). A d
 | Recuperação mecânica, complementar a AC10 | Primeiro marco `597a3677446810b5fcfc9355de0922aeaf6c0215`: 69 arquivos restaurados com hashes corretos e check aprovado na pasta separada |
 | GitHub privado e igualdade dos arquivos | Primeiro marco publicado e comparado por SHA Git dos 69 arquivos; revisão final identificada no recibo externo |
 | Codex global em sessão nova | Ativado; marcador, versão, caminho e sete passos reconhecidos em duas sessões efêmeras |
-| Leitura dos três documentos pelo CLI isolado | Bloqueada antes da execução; pendência explícita, sem contorno |
+| Leitura dos três documentos pelo CLI isolado | Falha inicial preservada; quatro novas variantes, última aceita: três leituras com texto integral correspondente e zero U+FFFD, sandbox read-only mantido |
 | Guia e links Obsidian | Guia criado; links no Início e organização; quatro wikilinks novos conferidos |
 | Recuperação das integrações | Três originais e quatro estados posteriores conferidos; rollback simulado sem alterar os alvos |
 
@@ -23,4 +23,4 @@ Os testes Python cobrem mestre desatualizado, links e âncoras ausentes, IDs dup
 
 Limites permanentes: fontes e anexos têm cobertura parcial; exemplos são simulações explicitamente identificadas; não há benchmark de modelo menor, teste dos projetos externos nem comprovação de sincronização remota do vault.
 
-O [ensaio do Codex](ensaio-codex-2026-12-03.md) registra versões, parâmetros temporários, consumo e bloqueio de leitura. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior. No Home, a única mudança foi inserir o link do guia.
+O [ensaio do Codex](ensaio-codex-2026-12-03.md) registra versões, parâmetros temporários, consumo e bloqueio inicial. O [diagnóstico posterior](debug-cli-2026-12-03.md) distingue a reprodução, a correção processual e o aceite. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior; seu hash e o de config.toml permaneceram iguais nos quatro testes. No Home, a única mudança da implantação foi inserir o link do guia.

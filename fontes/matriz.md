@@ -6,7 +6,7 @@ ID: MATRIZ-001 · Finalidade: ligar origem, formalização e verificação. Esco
 
 Conteúdo, origem, links, geração, publicação, recuperação e integração foram verificados conforme [validação](../evolucao/validacao.md). A avaliação comportamental AC01–AC10 não converte exemplos em operações reais.
 
-**Lacuna aberta:** o protocolo global carregou em sessões novas, mas a leitura dos documentos pelo CLI isolado foi recusada antes da execução. Ver [ensaio](../evolucao/ensaio-codex-2026-12-03.md) e ficha `HUB-DIAGNOSTICAR-LEITURA-CLI` no [cartão](../RETOMADA.md). Essa parte não é declarada concluída. A cobertura histórica parcial permanece inalterada.
+**Lacuna de integração resolvida em 03/12/2026:** a recusa inicial de leitura pelo CLI foi reproduzida e corrigida no ambiente de teste. Três arquivos foram lidos com fidelidade textual, sem o mestre, preservando o sandbox. O [ensaio original](../evolucao/ensaio-codex-2026-12-03.md) permanece histórico; [diagnóstico e aceite](../evolucao/debug-cli-2026-12-03.md) registram a nova evidência e o [cartão](../RETOMADA.md) encerra a ficha. A cobertura histórica parcial permanece inalterada.
 
 ## Matriz histórica
 

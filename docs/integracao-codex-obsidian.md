@@ -4,13 +4,19 @@ ID: INT-001 · Finalidade: aplicar a entrada comum preservando o ambiente existe
 
 ## Codex
 
-O protocolo compacto será acrescentado ao `AGENTS.md` global, sem substituir o texto existente. Ele aponta para esta biblioteca e contém as sete ações de início: classificar o pedido; localizar instruções e estado; separar comprovado, pendente e desconhecido; consolidar objetivo e limites; selecionar contexto; planejar proporcionalmente; definir próxima ação verificável.
+O protocolo compacto foi acrescentado ao `AGENTS.md` global, sem substituir o texto existente. Ele aponta para esta biblioteca e contém as sete ações de início: classificar o pedido; localizar instruções e estado; separar comprovado, pendente e desconhecido; consolidar objetivo e limites; selecionar contexto; planejar proporcionalmente; definir próxima ação verificável.
 
 O arquivo global normalmente fica em `~/.codex/AGENTS.md`. A localização efetiva depende de `CODEX_HOME`; confira o ambiente antes de editar. `AGENTS.override.md` pode prevalecer no mesmo nível. Instruções locais mais específicas continuam compondo a cadeia. O mecanismo documentado limita por padrão o tamanho agregado de instruções de projeto a 32 KiB; por isso o protocolo é compacto e o mestre permanece sob demanda. Essas características são uma referência técnica datada de 03/12/2026, consultada na [documentação oficial de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md), não regras pessoais permanentes.
 
 Para instalar ou atualizar: leia o arquivo atual e eventuais overrides, guarde cópia e hash, identifique o bloco por marcadores, altere somente esse bloco, confira que o conteúdo anterior foi preservado e abra uma sessão nova para verificar a leitura. Se a cópia local estiver ausente, o agente deve registrar a indisponibilidade, usar as instruções acessíveis e recuperar somente o contexto necessário por um acesso autorizado. Nunca inventar que o manual foi carregado.
 
 Uma sessão já aberta não comprova recarregamento. O teste em sessão nova deve pedir a identificação do protocolo, da entrada da biblioteca e de uma próxima ação com aceite, sem fornecer o texto do protocolo no próprio prompt. Confirme os arquivos realmente lidos no registro da sessão. Isso demonstra carregamento no ambiente testado; não demonstra que todo cliente, dispositivo ou sessão existente foi atualizado.
+
+### Ensaio Windows corrigido em 03/12/2026
+
+O CLI 0.163.0-alpha.11.2, com `--ignore-user-config`, precisou receber `-c windows.sandbox="elevated"` para selecionar explicitamente o backend já provisionado. A política permaneceu `--sandbox read-only`; a configuração permanente não foi editada. O nome `elevated` identifica a implementação e seu provisionamento, não execução dos comandos como administrador. Essa distinção consta na [documentação oficial do sandbox Windows](https://learn.chatgpt.com/docs/windows/windows-sandbox).
+
+Nesse isolamento, a saída PowerShell direta corrompeu Unicode e a criação de UTF8Encoding foi recusada pelo modo restrito. A forma verificada foi `Get-Content -Raw -Encoding UTF8 -LiteralPath 'CAMINHO' | ConvertTo-Json -Compress -EscapeHandling EscapeNonAscii`, interpretando a saída como string JSON. Não alterar o modo de linguagem para ler documentação. O [registro ENS-002](../evolucao/debug-cli-2026-12-03.md) contém comparação, consumo e procedimento repetível. A versão documental 1.0.1 não muda o protocolo global aprovado 1.0.0.
 
 ## Obsidian
 

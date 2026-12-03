@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "chapters": [
     {
       "id": "entrada",
@@ -295,6 +295,11 @@
       "id": "validacao",
       "path": "evolucao/validacao.md",
       "title": "Validação"
+    },
+    {
+      "id": "debug-cli",
+      "path": "evolucao/debug-cli-2026-12-03.md",
+      "title": "Diagnóstico e aceite do CLI"
     },
     {
       "id": "retomada",

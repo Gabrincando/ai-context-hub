@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "runs": [
+    {
+      "mode": "baseline",
+      "cli_exit_code": 0,
+      "elapsed_seconds": 75.9,
+      "usage": [
+        {
+          "input_tokens": 114208,
+          "cached_input_tokens": 92928,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2116,
+          "reasoning_output_tokens": 1055
+        }
+      ],
+      "watched_unchanged": true,
+      "completed_commands": 0,
+      "reads": [
+        {
+          "path": "docs/navigation.md",
+          "sha256": "7fed0fe9eda8bae8a988feae6db48f96e714db9738f44f88877a43ee2080276d",
+          "matching_commands": 0
+        },
+        {
+          "path": "nucleo/inicio.md",
+          "sha256": "316b2ff4162aa79f7a95c4221ff9f46246812e19e6393d3b419b56b1cc4f6955",
+          "matching_commands": 0
+        },
+        {
+          "path": "RETOMADA.md",
+          "sha256": "c6cd5da57cdb1656fbae2d85f1908e8e9c0c9817696c893b45551d55a9cc2bc5",
+          "matching_commands": 0
+        }
+      ],
+      "events_sha256": "c7c2990cd9416c84cf765b1865063100a518740b41410bea04a69eee39ab57ff"
+    },
+    {
+      "mode": "backend",
+      "cli_exit_code": 0,
+      "elapsed_seconds": 65.41,
+      "usage": [
+        {
+          "input_tokens": 100162,
+          "cached_input_tokens": 85632,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1881,
+          "reasoning_output_tokens": 750
+        }
+      ],
+      "watched_unchanged": true,
+      "completed_commands": 3,
+      "reads": [
+        {
+          "path": "docs/navigation.md",
+          "sha256": "7fed0fe9eda8bae8a988feae6db48f96e714db9738f44f88877a43ee2080276d",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 107,
+          "normalized_text_equal": false
+        },
+        {
+          "path": "nucleo/inicio.md",
+          "sha256": "316b2ff4162aa79f7a95c4221ff9f46246812e19e6393d3b419b56b1cc4f6955",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 129,
+          "normalized_text_equal": false
+        },
+        {
+          "path": "RETOMADA.md",
+          "sha256": "c6cd5da57cdb1656fbae2d85f1908e8e9c0c9817696c893b45551d55a9cc2bc5",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 87,
+          "normalized_text_equal": false
+        }
+      ],
+      "events_sha256": "91b157885e93e0c5f97b527a858b91c2af399afd1c270f27299300e5a44a7d2c"
+    },
+    {
+      "mode": "utf8",
+      "cli_exit_code": 0,
+      "elapsed_seconds": 60.39,
+      "usage": [
+        {
+          "input_tokens": 75710,
+          "cached_input_tokens": 61056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1832,
+          "reasoning_output_tokens": 586
+        }
+      ],
+      "watched_unchanged": true,
+      "completed_commands": 3,
+      "reads": [
+        {
+          "path": "docs/navigation.md",
+          "sha256": "7fed0fe9eda8bae8a988feae6db48f96e714db9738f44f88877a43ee2080276d",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 107,
+          "normalized_text_equal": false
+        },
+        {
+          "path": "nucleo/inicio.md",
+          "sha256": "316b2ff4162aa79f7a95c4221ff9f46246812e19e6393d3b419b56b1cc4f6955",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 129,
+          "normalized_text_equal": false
+        },
+        {
+          "path": "RETOMADA.md",
+          "sha256": "c6cd5da57cdb1656fbae2d85f1908e8e9c0c9817696c893b45551d55a9cc2bc5",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 87,
+          "normalized_text_equal": false
+        }
+      ],
+      "events_sha256": "31a29d4f44c1f7c21c75a4d2b917ffa5b9d0a3ac937586c8f0a6cffea8fca027"
+    },
+    {
+      "mode": "json",
+      "cli_exit_code": 0,
+      "elapsed_seconds": 63.86,
+      "usage": [
+        {
+          "input_tokens": 104361,
+          "cached_input_tokens": 88320,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1618,
+          "reasoning_output_tokens": 516
+        }
+      ],
+      "watched_unchanged": true,
+      "completed_commands": 3,
+      "reads": [
+        {
+          "path": "docs/navigation.md",
+          "sha256": "7fed0fe9eda8bae8a988feae6db48f96e714db9738f44f88877a43ee2080276d",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 0,
+          "normalized_text_equal": true
+        },
+        {
+          "path": "nucleo/inicio.md",
+          "sha256": "316b2ff4162aa79f7a95c4221ff9f46246812e19e6393d3b419b56b1cc4f6955",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 0,
+          "normalized_text_equal": true
+        },
+        {
+          "path": "RETOMADA.md",
+          "sha256": "c6cd5da57cdb1656fbae2d85f1908e8e9c0c9817696c893b45551d55a9cc2bc5",
+          "matching_commands": 1,
+          "exit_code": 0,
+          "replacement_characters": 0,
+          "normalized_text_equal": true
+        }
+      ],
+      "events_sha256": "a49cd6e54252862fe84858a1d2cdc70a54a58abe0e711dbc3f20db6dc7552e7b"
+    }
+  ],
+  "accepted": true
+}

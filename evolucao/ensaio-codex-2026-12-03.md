@@ -1,6 +1,6 @@
 # Ensaio de carregamento global — 03/12/2026
 
-ID: ENS-001 · Finalidade: verificar o protocolo em sessão nova. Escopo: ambiente local desta implantação. Estado: carregamento confirmado; leitura documental pelo CLI isolado bloqueada. Origem: plano F09.
+ID: ENS-001 · Finalidade: verificar o protocolo em sessão nova. Escopo: ensaio inicial desta implantação, preservado como histórico. Estado deste ensaio: carregamento confirmado; leitura bloqueada à época. A pendência foi posteriormente resolvida no [diagnóstico complementar](debug-cli-2026-12-03.md). Origem: plano F09.
 
 ## Condições e resultado
 
@@ -19,7 +19,7 @@ A tentativa de `Get-Content -LiteralPath` sobre `docs/navigation.md` foi recusad
 | Agente sem histórico localiza ficha sem o mestre | Confirmado separadamente na avaliação independente |
 | Todos os clientes e computadores acessarão a biblioteca | Não demonstrado; depende de acesso e instruções locais |
 
-O teste adicional de leitura permanece pendente no [cartão](../RETOMADA.md) e na [matriz](../fontes/matriz.md). A leitura realizada pelo coordenador e pelo avaliador independente não substitui a prova que faltou nesse isolamento específico.
+Ao término deste ensaio inicial, o teste adicional de leitura permanecia pendente no cartão e na matriz. A leitura realizada pelo coordenador e pelo avaliador independente não substituía a prova que faltava nesse isolamento específico. O [diagnóstico complementar](debug-cli-2026-12-03.md) registra a prova posterior; os resultados acima não foram reclassificados retroativamente.
 
 ## Consumo observado
 
@@ -30,6 +30,6 @@ O teste adicional de leitura permanece pendente no [cartão](../RETOMADA.md) e n
 
 Valores dos eventos `turn.completed`; não são custo monetário nem consumo total da construção. A carga inclui instruções e catálogo do ambiente, não o mestre do hub, que permaneceu sem leitura. Não houve benchmark de modelo menor. Uma futura otimização precisa medir tarefa aceita e reduzir a carga dentro das permissões do ambiente; este ensaio não muda automaticamente plugins.
 
-## Próximo diagnóstico
+## Diagnóstico que este ensaio deixou pendente
 
 Identificar a política que recusou a leitura por logs ou mecanismo de diagnóstico autorizado. Repetir somente a leitura delimitada quando houver uma rota aprovada que a permita. Aceite: três arquivos realmente retornados, ficha e próxima ação corretas, nenhuma mutação nem leitura do mestre. Não repetir tentativas idênticas nem ampliar permissões como consequência implícita da instalação do hub.

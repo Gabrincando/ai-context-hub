@@ -8,6 +8,8 @@ O repositório privado `Gabrincando/ai-context-hub` é a fonte oficial do métod
 
 O Obsidian contém um guia de acesso e links. O protocolo global do Codex contém a entrada curta e o caminho de uma cópia local conferida. Nenhuma dessas integrações cria uma segunda lista de regras. Para atualizar o método, altere a referência canônica, gere o mestre, confira e publique. Atualize o guia quando a mudança afetar seus percursos.
 
+A versão documental 1.0.1 registra a correção do ambiente de teste; o protocolo global continua na versão aprovada 1.0.0, pois seus sete passos não mudaram. No ensaio CLI Windows, o processo seleciona explicitamente o sandbox já provisionado quando ignora config.toml. A leitura usa cmdlets padrão e transporte JSON com escapes Unicode para preservar acentos; essa representação não executa conteúdo nem altera o arquivo. Detalhes e limites ficam no [diagnóstico](../evolucao/debug-cli-2026-12-03.md), não nas regras pessoais permanentes.
+
 ## Oito áreas
 
 | Área | Diretório ou entrada | Regra de manutenção |

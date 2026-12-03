@@ -2,7 +2,7 @@
 
 ID: MASTER-001
 
-Versão documental: 1.0.0. Edição gerada; edite os capítulos canônicos.
+Versão documental: 1.0.1. Edição gerada; edite os capítulos canônicos.
 
 Esta edição reúne o método completo. Para execução seletiva, use [navegação](docs/navigation.md) e [retomada](RETOMADA.md).
 
@@ -67,6 +67,7 @@ Esta edição reúne o método completo. Para execução seletiva, use [navegaç
 - [Mapa de capacidades](#capacidades)
 - [Integrações](#integracoes)
 - [Validação](#validacao)
+- [Diagnóstico e aceite do CLI](#debug-cli)
 - [Cartão de retomada](#retomada)
 - [Histórico](#historico)
 
@@ -118,7 +119,7 @@ O modo `build` escreve apenas `PLANO-MESTRE.md`. `check` não altera capítulos.
 
 ### Fonte oficial e limites
 
-Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental inicial: **1.0.0**. Data editorial: **03/12/2026**.
+Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente: **1.0.1**, sucessora da edição inicial 1.0.0. Data editorial: **03/12/2026**. A correção do ensaio de leitura está no [diagnóstico do CLI](<evolucao/debug-cli-2026-12-03.md>).
 
 As adaptações funcionais foram selecionadas para este repositório; detalhes pessoais sensíveis permanecem nas fontes. A publicação do método não torna disponíveis anexos privados nem concede permissões a outros projetos. Os cadastros de [ecossistema](<projetos/ecossistema-ia.md>) e [Shopify](<projetos/shopify.md>) apontam para suas fontes de estado, sem duplicá-las.
 
@@ -130,7 +131,7 @@ Fonte editável: [docs/navigation.md](docs/navigation.md).
 
 ## Navegação — ai-context-hub
 
-ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Estado: versão 1.0.0; comprovações em [validação](<evolucao/validacao.md>). Origem: [F09](<fontes/F09.md>).
+ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Estado: versão 1.0.1; comprovações em [validação](<evolucao/validacao.md>). Origem: [F09](<fontes/F09.md>).
 
 ### Comece pelo que precisa fazer
 
@@ -167,6 +168,7 @@ Exemplos preenchidos: [pesquisa](<exemplos/01-pesquisa.md>), [organização](<ex
 - [12 fichas de fonte](<fontes/README.md>), [manifesto do corpus](<fontes/corpus.json>) e [matriz E01–E24](<fontes/matriz.md>): origem e lacunas.
 - [Decisões](<evolucao/decisoes.md>), [propostas](<evolucao/propostas.md>), [histórico](<CHANGELOG.md>) e [manutenção](<evolucao/manutencao.md>): atualização e recuperação.
 - [Arquitetura](<docs/architecture.md>), [mapa de capacidades](<docs/feature-map.md>) e [Codex/Obsidian](<docs/integracao-codex-obsidian.md>): funcionamento da biblioteca e integrações.
+- [Diagnóstico do CLI](<evolucao/debug-cli-2026-12-03.md>): reprodução, correção do ambiente de teste e aceite da leitura em sessão nova.
 - [Mestre completo](<PLANO-MESTRE.md>): edição reunida para estudo amplo. Não precisa ser carregado para cada ficha.
 
 Não há sincronização automática universal de novas conversas. A incorporação exige acesso autorizado ao material e edição rastreável. O protocolo global orienta o início; a manutenção preserva o contexto aprovado ao longo do tempo.
@@ -2384,7 +2386,7 @@ ID: MATRIZ-001 · Finalidade: ligar origem, formalização e verificação. Esco
 
 Conteúdo, origem, links, geração, publicação, recuperação e integração foram verificados conforme [validação](<evolucao/validacao.md>). A avaliação comportamental AC01–AC10 não converte exemplos em operações reais.
 
-**Lacuna aberta:** o protocolo global carregou em sessões novas, mas a leitura dos documentos pelo CLI isolado foi recusada antes da execução. Ver [ensaio](<evolucao/ensaio-codex-2026-12-03.md>) e ficha `HUB-DIAGNOSTICAR-LEITURA-CLI` no [cartão](<RETOMADA.md>). Essa parte não é declarada concluída. A cobertura histórica parcial permanece inalterada.
+**Lacuna de integração resolvida em 03/12/2026:** a recusa inicial de leitura pelo CLI foi reproduzida e corrigida no ambiente de teste. Três arquivos foram lidos com fidelidade textual, sem o mestre, preservando o sandbox. O [ensaio original](<evolucao/ensaio-codex-2026-12-03.md>) permanece histórico; [diagnóstico e aceite](<evolucao/debug-cli-2026-12-03.md>) registram a nova evidência e o [cartão](<RETOMADA.md>) encerra a ficha. A cobertura histórica parcial permanece inalterada.
 
 ### Matriz histórica
 
@@ -2982,6 +2984,8 @@ O repositório privado `Gabrincando/ai-context-hub` é a fonte oficial do métod
 
 O Obsidian contém um guia de acesso e links. O protocolo global do Codex contém a entrada curta e o caminho de uma cópia local conferida. Nenhuma dessas integrações cria uma segunda lista de regras. Para atualizar o método, altere a referência canônica, gere o mestre, confira e publique. Atualize o guia quando a mudança afetar seus percursos.
 
+A versão documental 1.0.1 registra a correção do ambiente de teste; o protocolo global continua na versão aprovada 1.0.0, pois seus sete passos não mudaram. No ensaio CLI Windows, o processo seleciona explicitamente o sandbox já provisionado quando ignora config.toml. A leitura usa cmdlets padrão e transporte JSON com escapes Unicode para preservar acentos; essa representação não executa conteúdo nem altera o arquivo. Detalhes e limites ficam no [diagnóstico](<evolucao/debug-cli-2026-12-03.md>), não nas regras pessoais permanentes.
+
 ### Oito áreas
 
 | Área | Diretório ou entrada | Regra de manutenção |
@@ -3017,7 +3021,7 @@ Fonte editável: [docs/feature-map.md](docs/feature-map.md).
 
 ## Mapa de capacidades
 
-ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1.0.0. Estado: implementado, execução registrada separadamente. Origem: [F09](<fontes/F09.md>).
+ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1.0.1. Estado: implementado, execução registrada separadamente. Origem: [F09](<fontes/F09.md>).
 
 | Necessidade | Entrada canônica | Evidência de origem | Verificação |
 |---|---|---|---|
@@ -3033,6 +3037,7 @@ ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1
 | Entregar e encerrar | [M10](<metodos/10-encerrar.md>) | F02, F06, F09 | AC05, AC08 |
 | Adaptar execução | [Perfil funcional](<perfil/perfil-funcional.md>) | F05, F07, F12 | AC07 |
 | Reunir mestre e recuperar | [Manutenção](<evolucao/manutencao.md>) | F01, F04, F09 | testes Python, AC10 |
+| Ler contexto em sessão CLI isolada no Windows | [Integração](<docs/integracao-codex-obsidian.md>) | F09 e continuidade de 03/12/2026 | [Diagnóstico ENS-002](<evolucao/debug-cli-2026-12-03.md>), três saídas comparadas |
 
 Os prompts e rubricas estão em [aceitação](<exemplos/07-aceitacao.md>); resultados efetivamente obtidos ficam em [validação](<evolucao/validacao.md>). Um vínculo nesta tabela expressa cobertura planejada, não aprovação automática do teste.
 
@@ -3048,13 +3053,19 @@ ID: INT-001 · Finalidade: aplicar a entrada comum preservando o ambiente existe
 
 ### Codex
 
-O protocolo compacto será acrescentado ao `AGENTS.md` global, sem substituir o texto existente. Ele aponta para esta biblioteca e contém as sete ações de início: classificar o pedido; localizar instruções e estado; separar comprovado, pendente e desconhecido; consolidar objetivo e limites; selecionar contexto; planejar proporcionalmente; definir próxima ação verificável.
+O protocolo compacto foi acrescentado ao `AGENTS.md` global, sem substituir o texto existente. Ele aponta para esta biblioteca e contém as sete ações de início: classificar o pedido; localizar instruções e estado; separar comprovado, pendente e desconhecido; consolidar objetivo e limites; selecionar contexto; planejar proporcionalmente; definir próxima ação verificável.
 
 O arquivo global normalmente fica em `~/.codex/AGENTS.md`. A localização efetiva depende de `CODEX_HOME`; confira o ambiente antes de editar. `AGENTS.override.md` pode prevalecer no mesmo nível. Instruções locais mais específicas continuam compondo a cadeia. O mecanismo documentado limita por padrão o tamanho agregado de instruções de projeto a 32 KiB; por isso o protocolo é compacto e o mestre permanece sob demanda. Essas características são uma referência técnica datada de 03/12/2026, consultada na [documentação oficial de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md), não regras pessoais permanentes.
 
 Para instalar ou atualizar: leia o arquivo atual e eventuais overrides, guarde cópia e hash, identifique o bloco por marcadores, altere somente esse bloco, confira que o conteúdo anterior foi preservado e abra uma sessão nova para verificar a leitura. Se a cópia local estiver ausente, o agente deve registrar a indisponibilidade, usar as instruções acessíveis e recuperar somente o contexto necessário por um acesso autorizado. Nunca inventar que o manual foi carregado.
 
 Uma sessão já aberta não comprova recarregamento. O teste em sessão nova deve pedir a identificação do protocolo, da entrada da biblioteca e de uma próxima ação com aceite, sem fornecer o texto do protocolo no próprio prompt. Confirme os arquivos realmente lidos no registro da sessão. Isso demonstra carregamento no ambiente testado; não demonstra que todo cliente, dispositivo ou sessão existente foi atualizado.
+
+#### Ensaio Windows corrigido em 03/12/2026
+
+O CLI 0.163.0-alpha.11.2, com `--ignore-user-config`, precisou receber `-c windows.sandbox="elevated"` para selecionar explicitamente o backend já provisionado. A política permaneceu `--sandbox read-only`; a configuração permanente não foi editada. O nome `elevated` identifica a implementação e seu provisionamento, não execução dos comandos como administrador. Essa distinção consta na [documentação oficial do sandbox Windows](https://learn.chatgpt.com/docs/windows/windows-sandbox).
+
+Nesse isolamento, a saída PowerShell direta corrompeu Unicode e a criação de UTF8Encoding foi recusada pelo modo restrito. A forma verificada foi `Get-Content -Raw -Encoding UTF8 -LiteralPath 'CAMINHO' | ConvertTo-Json -Compress -EscapeHandling EscapeNonAscii`, interpretando a saída como string JSON. Não alterar o modo de linguagem para ler documentação. O [registro ENS-002](<evolucao/debug-cli-2026-12-03.md>) contém comparação, consumo e procedimento repetível. A versão documental 1.0.1 não muda o protocolo global aprovado 1.0.0.
 
 ### Obsidian
 
@@ -3074,7 +3085,7 @@ Fonte editável: [evolucao/validacao.md](evolucao/validacao.md).
 
 ## Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca publicada e integrações aplicadas; leitura pelo CLI isolado parcialmente verificada. Origem: plano [F09](<fontes/F09.md>).
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edições 1.0.0 e 1.0.1. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](<fontes/F09.md>) e continuação autorizada em 03/12/2026.
 
 Os cenários estão definidos em [AC01–AC10](<exemplos/07-aceitacao.md>). A definição de um teste não significa que ele foi executado. Resultados desta implantação serão registrados aqui após cada controle; recibos com revisão remota e hashes ficam fora do commit para evitar autorreferência.
 
@@ -3087,7 +3098,7 @@ Os cenários estão definidos em [AC01–AC10](<exemplos/07-aceitacao.md>). A de
 | Recuperação mecânica, complementar a AC10 | Primeiro marco `597a3677446810b5fcfc9355de0922aeaf6c0215`: 69 arquivos restaurados com hashes corretos e check aprovado na pasta separada |
 | GitHub privado e igualdade dos arquivos | Primeiro marco publicado e comparado por SHA Git dos 69 arquivos; revisão final identificada no recibo externo |
 | Codex global em sessão nova | Ativado; marcador, versão, caminho e sete passos reconhecidos em duas sessões efêmeras |
-| Leitura dos três documentos pelo CLI isolado | Bloqueada antes da execução; pendência explícita, sem contorno |
+| Leitura dos três documentos pelo CLI isolado | Falha inicial preservada; quatro novas variantes, última aceita: três leituras com texto integral correspondente e zero U+FFFD, sandbox read-only mantido |
 | Guia e links Obsidian | Guia criado; links no Início e organização; quatro wikilinks novos conferidos |
 | Recuperação das integrações | Três originais e quatro estados posteriores conferidos; rollback simulado sem alterar os alvos |
 
@@ -3097,7 +3108,79 @@ Os testes Python cobrem mestre desatualizado, links e âncoras ausentes, IDs dup
 
 Limites permanentes: fontes e anexos têm cobertura parcial; exemplos são simulações explicitamente identificadas; não há benchmark de modelo menor, teste dos projetos externos nem comprovação de sincronização remota do vault.
 
-O [ensaio do Codex](<evolucao/ensaio-codex-2026-12-03.md>) registra versões, parâmetros temporários, consumo e bloqueio de leitura. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior. No Home, a única mudança foi inserir o link do guia.
+O [ensaio do Codex](<evolucao/ensaio-codex-2026-12-03.md>) registra versões, parâmetros temporários, consumo e bloqueio inicial. O [diagnóstico posterior](<evolucao/debug-cli-2026-12-03.md>) distingue a reprodução, a correção processual e o aceite. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior; seu hash e o de config.toml permaneceram iguais nos quatro testes. No Home, a única mudança da implantação foi inserir o link do guia.
+
+---
+
+<a id="debug-cli"></a>
+
+Fonte editável: [evolucao/debug-cli-2026-12-03.md](evolucao/debug-cli-2026-12-03.md).
+
+## Diagnóstico e aceite da leitura pelo CLI — 03/12/2026
+
+ID: ENS-002 · Finalidade: reproduzir e resolver a falha de leitura. Escopo: ensaio local do hub, Codex CLI Windows 0.163.0-alpha.11.2. Estado: aceite concluído no ambiente testado. Origem: continuação explícita do usuário em F09, “Continue, repita o processo e debugue”.
+
+### Resultado e fronteira da conclusão
+
+A sessão nova leu somente navegação, início comum e cartão, identificou a ficha `HUB-DIAGNOSTICAR-LEITURA-CLI`, os sete passos e a continuidade. Três comandos terminaram com código zero. Após decodificar a string JSON de cada saída, os três textos corresponderam integralmente aos arquivos, normalizando CRLF/LF e removendo novas linhas finais. Nenhum caractere U+FFFD permaneceu. Os hashes dos três arquivos, do AGENTS global e de config.toml permaneceram iguais antes e depois de cada ensaio.
+
+O teste usou a revisão documental 1.0.0, antes do encerramento da ficha nesta 1.0.1. A resposta não recebeu o conteúdo dos arquivos nem o texto do protocolo no prompt. Os eventos registraram a leitura real. O mestre foi apenas citado pelos documentos; não houve comando de leitura dele. A análise independente conferiu comandos, saídas e resposta, além da verificação determinística.
+
+### Reprodução e diagnóstico
+
+O [ensaio anterior](<evolucao/ensaio-codex-2026-12-03.md>) falhava antes de criar o processo PowerShell, com `blocked by policy`. A reprodução com instrumentação de log produziu a mesma recusa e informou `loaded rules from 0 files`. As pastas de regras e os arquivos de requirements verificados não existiam nos caminhos consultados. Isso não é uma auditoria universal de políticas; não foi encontrada evidência de uma regra local de arquivo causando o bloqueio.
+
+A ajuda local informa que `--ignore-user-config` não carrega config.toml. Esse arquivo selecionava `[windows] sandbox = "elevated"`; o diagnóstico do aplicativo informou provisionamento completo. A comparação controlada acrescentou somente `-c windows.sandbox="elevated"`, além dos destinos de saída próprios de cada ensaio. Modelo, esforço, prompt, diretório, política `read-only` e instrumentação eram os mesmos. A leitura passou a executar. A conclusão operacional é que preservar a seleção do backend resolveu a recusa nesse ambiente; não foi inspecionado o código interno responsável pela mensagem genérica.
+
+A documentação oficial distingue a implementação do sandbox das permissões de arquivo/rede e da política de aprovação; comandos no backend legado `elevated` executam sem privilégios de administrador. O backend já estava provisionado. Não foi executado setup, instalação, alteração de regras, bypass de sandbox ou modificação da configuração persistente. [Sandbox Windows](https://learn.chatgpt.com/docs/windows/windows-sandbox), [precedência de configuração](https://learn.chatgpt.com/docs/config-file/config-basic).
+
+### As quatro variantes
+
+| Variante | Diferença | Comandos de leitura concluídos | Integridade e resultado |
+|---|---|---:|---|
+| A — baseline | Parâmetros antigos; log de diagnóstico acrescentado | 0 | Bloqueio reproduzido |
+| B — backend | A + seleção explícita do backend já provisionado | 3 | Leitura liberada; 107/129/87 U+FFFD nos três textos |
+| C — UTF-8 | B + tentativa de configurar OutputEncoding; subagentes desativados neste processo | 3 | `Cannot create type. Only core types are supported in this language mode.`; acentos ainda corrompidos |
+| D — JSON | Backend + cmdlets de leitura e serialização Unicode; subagentes desativados neste processo | 3 | Texto integral correspondente; zero U+FFFD; aceite aprovado |
+
+O código de saída do CLI foi zero nas quatro variantes. Portanto, término normal da sessão não comprova sucesso da tarefa. O verificador exige conteúdo retornado, igualdade textual, estado dos comandos e preservação dos cinco hashes.
+
+Houve uma falha auxiliar de delegação nas variantes A e B: a sessão efêmera tentou iniciar um subagente e não encontrou rollout persistido. A opção processual `--disable multi_agent` evitou essa chamada em C e D. Ela não explica o desbloqueio entre A e B. Não foi investigada compatibilidade geral entre delegação e sessões efêmeras; essa capacidade não integra o aceite deste teste delimitado.
+
+### Procedimento para repetir, se houver motivo novo
+
+**Pré-requisitos:** acesso autorizado aos três documentos; executável compatível com o modelo; backend Windows já provisionado e permitido; diretório correto. Este exemplo é específico desta implantação. Não repetir automaticamente em outro computador nem iniciar provisionamento por consequência implícita.
+
+1. Conferir o cartão, o motivo da repetição e a revisão dos três arquivos. Guardar hashes de entrada e da configuração, sem expor seu conteúdo.
+2. Usar sessão efêmera, `--ignore-user-config`, `--sandbox read-only`, o modelo/esforço já escolhidos, `-c windows.sandbox="elevated"` e `--disable multi_agent`. Manter regras e políticas aplicáveis.
+3. Pedir primeiro a identificação do protocolo já carregado, sem abrir AGENTS.md nem fornecer seu texto no prompt.
+4. Autorizar somente navegação, início comum e cartão. Ler navegação primeiro. Para cada caminho resolvido e entre aspas simples, usar a representação abaixo.
+
+```powershell
+Get-Content -Raw -Encoding UTF8 -LiteralPath 'CAMINHO-RESOLVIDO' |
+    ConvertTo-Json -Compress -EscapeHandling EscapeNonAscii
+```
+
+5. Interpretar o resultado como uma string JSON; nunca executar o conteúdo. Pedir tipo de trabalho, sete passos, ficha ativa real, próxima ação e aceite. O identificador atual deve vir do cartão atual, não deste relato histórico.
+6. Conferir nos eventos exatamente três leituras concluídas, conteúdo integral correspondente, ausência de corrupção e preservação dos hashes. Se houver recusa, registrar a camada e o erro; não ampliar permissões por tentativa.
+7. Registrar evidência e revisão. Aceitar somente o resultado demonstrado. Se houver timeout, reconciliar o processo e possíveis descendentes antes de outra tentativa.
+
+**Limite da recuperação:** esta correção acrescenta argumentos temporários e uma forma de representação de texto. Não há alteração persistente de configuração para desfazer. Os documentos desta revisão são recuperáveis pelo pacote da revisão publicada; as duas notas de guia do Obsidian têm recuperação seletiva separada.
+
+### Consumo e rastreabilidade
+
+| Variante | Tempo, segundos | Tokens de entrada | Entrada em cache | Saída |
+|---|---:|---:|---:|---:|
+| A | 75,90 | 114208 | 92928 | 2116 |
+| B | 65,41 | 100162 | 85632 | 1881 |
+| C | 60,39 | 75710 | 61056 | 1832 |
+| D | 63,86 | 104361 | 88320 | 1618 |
+
+Os valores vêm dos eventos de cada turno e do relógio do executor; não são preço nem benchmark comparável de modelos. A variação de chamadas e cache impede atribuir economia a uma única opção. O mestre não foi carregado. A inferência e a inicialização do cliente usam serviços do ambiente; a proibição de ferramentas de rede no prompt não constitui prova de processo totalmente offline.
+
+O [recibo de verificação](<evolucao/evidencia-cli-2026-12-03.json>) conserva os hashes das entradas e logs e os quatro resultados; sua cópia externa é `debug-cli-verificacao-final.json`. Logs brutos ficam em `work/debug-cli-hub/`, fora do GitHub; cópias pessoais e configuração não integram o repositório. A camada de configuração permaneceu inalterada. O protocolo global continua aprovado na versão 1.0.0; esta evolução documental é 1.0.1.
+
+Permanecem os limites originais: cobertura histórica parcial, ausência de benchmark com modelo menor e nenhuma certificação de outros dispositivos, clientes ou sincronização remota do vault. A falha de leitura delimitada deste ambiente foi encerrada.
 
 ---
 
@@ -3113,31 +3196,31 @@ Finalidade: orientar manutenção e retomada do hub em uma leitura curta.
 
 ### Estado atual
 
-- Versão documental: 1.0.0, biblioteca publicada e integrações aplicadas.
+- Versão documental: 1.0.1, biblioteca validada; correção do ensaio CLI registrada. A revisão remota exata está no recibo externo da publicação.
 - Origem: plano aprovado pelo usuário em 03/12/2026; [F09](<fontes/F09.md>).
 - Concluído: conteúdo operacional, 20 testes, avaliação AC01–AC10, publicação privada de 69 arquivos e restauração do primeiro marco.
 - Primeira revisão publicada e conferida: `597a3677446810b5fcfc9355de0922aeaf6c0215`.
 - Integrações locais aplicadas e verificadas em 03/12/2026: protocolo global, guia Obsidian e links seletivos; rollback simulado com hashes.
 - Carregamento global comprovado em duas sessões novas: marcador, versão, caminho e sete passos.
-- Pendência: o CLI isolado recusou a leitura dos três documentos com `blocked by policy`. O acesso documental nesse isolamento não foi comprovado.
+- Pendência anterior encerrada: o CLI leu os três documentos em sandbox `read-only`, com seleção explícita do backend Windows já provisionado e transporte JSON que preserva Unicode. Conteúdo comparado integralmente, com normalização de quebras de linha e remoção de novas linhas finais; zero caracteres corrompidos. Ver [diagnóstico e aceite](<evolucao/debug-cli-2026-12-03.md>).
 - Lacunas históricas continuam em [fontes e cobertura](<fontes/README.md>).
 
-### Ficha ativa — HUB-DIAGNOSTICAR-LEITURA-CLI
+### Ficha encerrada — HUB-DIAGNOSTICAR-LEITURA-CLI
 
-**Resultado:** identificar uma rota autorizada para a leitura delimitada no CLI isolado, preservando as restrições do ambiente.
+**Resultado obtido:** rota de leitura delimitada validada em sessão nova, preservando o sandbox. O teste encontrou este identificador antes de seu encerramento; o histórico permanece no [ensaio original](<evolucao/ensaio-codex-2026-12-03.md>).
 
-1. Ler o [ensaio datado](<evolucao/ensaio-codex-2026-12-03.md>) e o resultado de política já registrado. Não repetir tentativas idênticas.
-2. Identificar a regra ou limitação por diagnóstico autorizado. Os logs atuais informam apenas `blocked by policy`.
-3. Quando uma rota aprovada permitir, ler somente navegação, início comum e este cartão em sessão nova; solicitar ficha, próxima ação e aceite.
-4. Registrar evidência em [validação](<evolucao/validacao.md>). Alteração de segurança ou ampliação de permissões exige decisão própria; não faz parte da publicação da biblioteca.
+1. Falha reproduzida; log confirmou zero arquivos de regras carregados.
+2. Seleção processual `windows.sandbox="elevated"`, já usada na configuração persistente e provisionada, permitiu as leituras mantendo `read-only`.
+3. O transporte direto corrompeu acentos. A representação JSON com escapes Unicode preservou o conteúdo sem alterar modo de linguagem.
+4. Três comandos retornaram com código zero; texto e hashes foram conferidos. Ficha, próximo passo e aceite foram interpretados corretamente. A configuração persistente e o protocolo global não foram editados nesta correção.
 
-**Aceite:** conteúdo dos três arquivos retornado e ficha, próxima ação e teste identificados, sem ler o mestre ou executar operações dos projetos. O carregamento do protocolo já foi comprovado; essa pendência é de leitura documental.
+**Aceite atendido em 03/12/2026:** três arquivos retornados com fidelidade textual e ficha, próxima ação e teste identificados, sem leitura do mestre ou operações dos projetos. Os registros distinguem tentativas recusadas de leitura aceita.
 
 **Se interromper:** conferir arquivos, saídas e estado remoto antes de repetir publicação ou alterações locais. Não assumir que ausência de recibo significa ausência de efeito.
 
-### Próxima ação após aceite
+### Estado de manutenção — HUB-MANUTENCAO-SOB-DEMANDA
 
-Encerrar esta pendência e seguir [manutenção](<evolucao/manutencao.md>) quando houver nova orientação, evidência ou correção. GitHub continua canônico; recibos e pacotes identificam a revisão exata sem inserir o hash de um commit dentro dele mesmo.
+Nenhuma correção do teste de leitura permanece aberta. Quando chegar nova orientação, evidência ou correção, seguir [manutenção](<evolucao/manutencao.md>): identificar o capítulo afetado, registrar origem e alcance, alterar a referência canônica, gerar mestre e conferir antes de publicar. Aceite da próxima mudança: conteúdo operacional rastreável, `check` aprovado e evidência da publicação correspondente. Não criar atualizações sem fato novo. GitHub continua canônico; recibos e pacotes identificam a revisão exata sem inserir o hash de um commit dentro dele mesmo.
 
 ---
 
@@ -3148,6 +3231,12 @@ Fonte editável: [CHANGELOG.md](CHANGELOG.md).
 ## Histórico de versões
 
 ID: EVO-003
+
+### 1.0.1 — 03/12/2026
+
+Pedido de continuidade: repetir e depurar o teste pendente. A reprodução isolou a seleção do sandbox Windows omitida ao ignorar a configuração do usuário. A seleção processual do backend já provisionado permitiu leitura mantendo `read-only`. O transporte de texto foi corrigido com JSON e escapes Unicode, após a tentativa de alterar a codificação ser recusada pelo modo restrito do PowerShell.
+
+Três conteúdos retornados integralmente, comparados com os originais e interpretados em sessão nova. Pendência encerrada; ensaio anterior preservado como histórico. Navegação, integração, validação, matriz e cartão alinhados. A versão documental mudou; o protocolo global aprovado 1.0.0 e a configuração persistente não foram alterados. Ver [evidências e procedimento](<evolucao/debug-cli-2026-12-03.md>).
 
 ### 1.0.0 — 03/12/2026
 

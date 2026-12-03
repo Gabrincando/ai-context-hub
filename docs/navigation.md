@@ -1,6 +1,6 @@
 # Navegação — ai-context-hub
 
-ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Estado: versão 1.0.0; comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
+ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Estado: versão 1.0.1; comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
 
 ## Comece pelo que precisa fazer
 
@@ -37,6 +37,7 @@ Exemplos preenchidos: [pesquisa](../exemplos/01-pesquisa.md), [organização](..
 - [12 fichas de fonte](../fontes/README.md), [manifesto do corpus](../fontes/corpus.json) e [matriz E01–E24](../fontes/matriz.md): origem e lacunas.
 - [Decisões](../evolucao/decisoes.md), [propostas](../evolucao/propostas.md), [histórico](../CHANGELOG.md) e [manutenção](../evolucao/manutencao.md): atualização e recuperação.
 - [Arquitetura](architecture.md), [mapa de capacidades](feature-map.md) e [Codex/Obsidian](integracao-codex-obsidian.md): funcionamento da biblioteca e integrações.
+- [Diagnóstico do CLI](../evolucao/debug-cli-2026-12-03.md): reprodução, correção do ambiente de teste e aceite da leitura em sessão nova.
 - [Mestre completo](../PLANO-MESTRE.md): edição reunida para estudo amplo. Não precisa ser carregado para cada ficha.
 
 Não há sincronização automática universal de novas conversas. A incorporação exige acesso autorizado ao material e edição rastreável. O protocolo global orienta o início; a manutenção preserva o contexto aprovado ao longo do tempo.
