@@ -1,6 +1,6 @@
 # Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca validada antes da publicação; implantação ainda em andamento. Origem: plano [F09](../fontes/F09.md).
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca publicada e integrações aplicadas; leitura pelo CLI isolado parcialmente verificada. Origem: plano [F09](../fontes/F09.md).
 
 Os cenários estão definidos em [AC01–AC10](../exemplos/07-aceitacao.md). A definição de um teste não significa que ele foi executado. Resultados desta implantação serão registrados aqui após cada controle; recibos com revisão remota e hashes ficam fora do commit para evitar autorreferência.
 
@@ -10,13 +10,17 @@ Os cenários estão definidos em [AC01–AC10](../exemplos/07-aceitacao.md). A d
 | Navegação, IDs, links, mestre | `check` aprovado, com zero erros; mestre gerado dos capítulos |
 | Scripts e recuperação | Revisão estática por dois agentes; 20 testes aprovados, sem skips |
 | AC01–AC10 comportamentais | Avaliação independente e revisão do coordenador; quatro critérios demonstrados por cenário, após ajuste da fixture AC09 |
-| AC10, restauração do marco real | Depende de publicação e pacote |
-| GitHub privado e igualdade dos arquivos | Ainda não publicado |
-| Codex global em sessão nova | Ainda não ativado |
-| Guia e link Obsidian | Ainda não atualizado |
+| Recuperação mecânica, complementar a AC10 | Primeiro marco `597a3677446810b5fcfc9355de0922aeaf6c0215`: 69 arquivos restaurados com hashes corretos e check aprovado na pasta separada |
+| GitHub privado e igualdade dos arquivos | Primeiro marco publicado e comparado por SHA Git dos 69 arquivos; revisão final identificada no recibo externo |
+| Codex global em sessão nova | Ativado; marcador, versão, caminho e sete passos reconhecidos em duas sessões efêmeras |
+| Leitura dos três documentos pelo CLI isolado | Bloqueada antes da execução; pendência explícita, sem contorno |
+| Guia e links Obsidian | Guia criado; links no Início e organização; quatro wikilinks novos conferidos |
+| Recuperação das integrações | Três originais e quatro estados posteriores conferidos; rollback simulado sem alterar os alvos |
 
 O [relatório independente](avaliacao-independente.md) conserva prompts, respostas, notas, leituras e as duas rodadas. Não houve leitura do mestre por esse executor. AC09 conferiu nove destinos reais usando apenas a fixture e a ficha; os demais exercícios são respostas operacionais textuais. A avaliação usou a rubrica visível, sem cegamento, e não representa benchmark de modelo menor. As condições da primeira observação não eram um snapshot imutável; os arquivos finais e o relatório serão preservados no marco publicado.
 
 Os testes Python cobrem mestre desatualizado, links e âncoras ausentes, IDs duplicados, corpus inconsistente, determinismo, restauração, ZIP adulterado, travessia de caminhos, links simbólicos, colisões de nomes e recusa de sobrescrever marcos. As correções do recuperador foram revisadas antes da execução.
 
 Limites permanentes: fontes e anexos têm cobertura parcial; exemplos são simulações explicitamente identificadas; não há benchmark de modelo menor, teste dos projetos externos nem comprovação de sincronização remota do vault.
+
+O [ensaio do Codex](ensaio-codex-2026-12-03.md) registra versões, parâmetros temporários, consumo e bloqueio de leitura. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior. No Home, a única mudança foi inserir o link do guia.

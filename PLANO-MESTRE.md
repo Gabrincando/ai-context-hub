@@ -2380,6 +2380,14 @@ Fonte editável: [fontes/matriz.md](fontes/matriz.md).
 
 ID: MATRIZ-001 · Finalidade: ligar origem, formalização e verificação. Escopo: E01–E24 do corpus inicial. Estado: mapeamento documental; cenários de aceitação não executados por esta matriz.
 
+### Cobertura operacional
+
+Conteúdo, origem, links, geração, publicação, recuperação e integração foram verificados conforme [validação](<evolucao/validacao.md>). A avaliação comportamental AC01–AC10 não converte exemplos em operações reais.
+
+**Lacuna aberta:** o protocolo global carregou em sessões novas, mas a leitura dos documentos pelo CLI isolado foi recusada antes da execução. Ver [ensaio](<evolucao/ensaio-codex-2026-12-03.md>) e ficha `HUB-DIAGNOSTICAR-LEITURA-CLI` no [cartão](<RETOMADA.md>). Essa parte não é declarada concluída. A cobertura histórica parcial permanece inalterada.
+
+### Matriz histórica
+
 Cada linha liga uma evidência ao princípio reutilizável, ao procedimento, a um exemplo novo e a um cenário de aceitação. Os exemplos não reencenam como fatos os projetos históricos. A ligação é uma proposta de aplicação aprovada no método atual; a classificação histórica permanece visível.
 
 | Evidência e fonte | Classe e limite | Preferência ou princípio formalizado | Procedimento | Exemplo | Teste |
@@ -3066,7 +3074,7 @@ Fonte editável: [evolucao/validacao.md](evolucao/validacao.md).
 
 ## Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca validada antes da publicação; implantação ainda em andamento. Origem: plano [F09](<fontes/F09.md>).
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edição 1.0.0. Estado: biblioteca publicada e integrações aplicadas; leitura pelo CLI isolado parcialmente verificada. Origem: plano [F09](<fontes/F09.md>).
 
 Os cenários estão definidos em [AC01–AC10](<exemplos/07-aceitacao.md>). A definição de um teste não significa que ele foi executado. Resultados desta implantação serão registrados aqui após cada controle; recibos com revisão remota e hashes ficam fora do commit para evitar autorreferência.
 
@@ -3076,16 +3084,20 @@ Os cenários estão definidos em [AC01–AC10](<exemplos/07-aceitacao.md>). A de
 | Navegação, IDs, links, mestre | `check` aprovado, com zero erros; mestre gerado dos capítulos |
 | Scripts e recuperação | Revisão estática por dois agentes; 20 testes aprovados, sem skips |
 | AC01–AC10 comportamentais | Avaliação independente e revisão do coordenador; quatro critérios demonstrados por cenário, após ajuste da fixture AC09 |
-| AC10, restauração do marco real | Depende de publicação e pacote |
-| GitHub privado e igualdade dos arquivos | Ainda não publicado |
-| Codex global em sessão nova | Ainda não ativado |
-| Guia e link Obsidian | Ainda não atualizado |
+| Recuperação mecânica, complementar a AC10 | Primeiro marco `597a3677446810b5fcfc9355de0922aeaf6c0215`: 69 arquivos restaurados com hashes corretos e check aprovado na pasta separada |
+| GitHub privado e igualdade dos arquivos | Primeiro marco publicado e comparado por SHA Git dos 69 arquivos; revisão final identificada no recibo externo |
+| Codex global em sessão nova | Ativado; marcador, versão, caminho e sete passos reconhecidos em duas sessões efêmeras |
+| Leitura dos três documentos pelo CLI isolado | Bloqueada antes da execução; pendência explícita, sem contorno |
+| Guia e links Obsidian | Guia criado; links no Início e organização; quatro wikilinks novos conferidos |
+| Recuperação das integrações | Três originais e quatro estados posteriores conferidos; rollback simulado sem alterar os alvos |
 
 O [relatório independente](<evolucao/avaliacao-independente.md>) conserva prompts, respostas, notas, leituras e as duas rodadas. Não houve leitura do mestre por esse executor. AC09 conferiu nove destinos reais usando apenas a fixture e a ficha; os demais exercícios são respostas operacionais textuais. A avaliação usou a rubrica visível, sem cegamento, e não representa benchmark de modelo menor. As condições da primeira observação não eram um snapshot imutável; os arquivos finais e o relatório serão preservados no marco publicado.
 
 Os testes Python cobrem mestre desatualizado, links e âncoras ausentes, IDs duplicados, corpus inconsistente, determinismo, restauração, ZIP adulterado, travessia de caminhos, links simbólicos, colisões de nomes e recusa de sobrescrever marcos. As correções do recuperador foram revisadas antes da execução.
 
 Limites permanentes: fontes e anexos têm cobertura parcial; exemplos são simulações explicitamente identificadas; não há benchmark de modelo menor, teste dos projetos externos nem comprovação de sincronização remota do vault.
+
+O [ensaio do Codex](<evolucao/ensaio-codex-2026-12-03.md>) registra versões, parâmetros temporários, consumo e bloqueio de leitura. Os recibos locais conservam hashes e cópias pessoais; não foram publicados neste repositório. O AGENTS global tem 5.182 bytes e conserva integralmente seu texto anterior. No Home, a única mudança foi inserir o link do guia.
 
 ---
 
@@ -3101,28 +3113,31 @@ Finalidade: orientar manutenção e retomada do hub em uma leitura curta.
 
 ### Estado atual
 
-- Versão documental: 1.0.0, em preparação.
+- Versão documental: 1.0.0, biblioteca publicada e integrações aplicadas.
 - Origem: plano aprovado pelo usuário em 03/12/2026; [F09](<fontes/F09.md>).
-- Concluído nesta etapa: arquitetura editorial e divisão de autoria.
-- Em andamento: capítulos, fontes, exemplos e ferramentas.
-- Ainda não comprovado: validação integral, publicação, ativação global e guia no Obsidian.
+- Concluído: conteúdo operacional, 20 testes, avaliação AC01–AC10, publicação privada de 69 arquivos e restauração do primeiro marco.
+- Primeira revisão publicada e conferida: `597a3677446810b5fcfc9355de0922aeaf6c0215`.
+- Integrações locais aplicadas e verificadas em 03/12/2026: protocolo global, guia Obsidian e links seletivos; rollback simulado com hashes.
+- Carregamento global comprovado em duas sessões novas: marcador, versão, caminho e sete passos.
+- Pendência: o CLI isolado recusou a leitura dos três documentos com `blocked by policy`. O acesso documental nesse isolamento não foi comprovado.
+- Lacunas históricas continuam em [fontes e cobertura](<fontes/README.md>).
 
-### Ficha ativa — HUB-VALIDAR
+### Ficha ativa — HUB-DIAGNOSTICAR-LEITURA-CLI
 
-**Resultado:** biblioteca consistente, verificável e pronta para publicação.
+**Resultado:** identificar uma rota autorizada para a leitura delimitada no CLI isolado, preservando as restrições do ambiente.
 
-1. Ler [navegação](<docs/navigation.md>) e [manutenção](<evolucao/manutencao.md>).
-2. Revisar scripts; executar `python scripts/hub.py build`, `python scripts/hub.py check` e `python -m unittest discover -s tests` na raiz.
-3. Resolver os erros apontados, repetir somente os controles afetados e manter o mestre atualizado.
-4. Aplicar os cenários de [aceitação](<exemplos/07-aceitacao.md>), registrando evidências reais em `evolucao/validacao.md`.
+1. Ler o [ensaio datado](<evolucao/ensaio-codex-2026-12-03.md>) e o resultado de política já registrado. Não repetir tentativas idênticas.
+2. Identificar a regra ou limitação por diagnóstico autorizado. Os logs atuais informam apenas `blocked by policy`.
+3. Quando uma rota aprovada permitir, ler somente navegação, início comum e este cartão em sessão nova; solicitar ficha, próxima ação e aceite.
+4. Registrar evidência em [validação](<evolucao/validacao.md>). Alteração de segurança ou ampliação de permissões exige decisão própria; não faz parte da publicação da biblioteca.
 
-**Aceite:** zero links locais inválidos, fonte/ID rastreáveis, mestre igual à geração, testes aprovados e próximo passo encontrado por agente independente.
+**Aceite:** conteúdo dos três arquivos retornado e ficha, próxima ação e teste identificados, sem ler o mestre ou executar operações dos projetos. O carregamento do protocolo já foi comprovado; essa pendência é de leitura documental.
 
 **Se interromper:** conferir arquivos, saídas e estado remoto antes de repetir publicação ou alterações locais. Não assumir que ausência de recibo significa ausência de efeito.
 
 ### Próxima ação após aceite
 
-Publicar a revisão privada; comparar os arquivos remotos com os locais; gerar e restaurar o pacote; ativar integração global e guia Obsidian com cópias seletivas. Atualizar este cartão com evidência e próxima ação efetiva.
+Encerrar esta pendência e seguir [manutenção](<evolucao/manutencao.md>) quando houver nova orientação, evidência ou correção. GitHub continua canônico; recibos e pacotes identificam a revisão exata sem inserir o hash de um commit dentro dele mesmo.
 
 ---
 

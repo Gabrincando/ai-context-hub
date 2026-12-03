@@ -2,6 +2,14 @@
 
 ID: MATRIZ-001 · Finalidade: ligar origem, formalização e verificação. Escopo: E01–E24 do corpus inicial. Estado: mapeamento documental; cenários de aceitação não executados por esta matriz.
 
+## Cobertura operacional
+
+Conteúdo, origem, links, geração, publicação, recuperação e integração foram verificados conforme [validação](../evolucao/validacao.md). A avaliação comportamental AC01–AC10 não converte exemplos em operações reais.
+
+**Lacuna aberta:** o protocolo global carregou em sessões novas, mas a leitura dos documentos pelo CLI isolado foi recusada antes da execução. Ver [ensaio](../evolucao/ensaio-codex-2026-12-03.md) e ficha `HUB-DIAGNOSTICAR-LEITURA-CLI` no [cartão](../RETOMADA.md). Essa parte não é declarada concluída. A cobertura histórica parcial permanece inalterada.
+
+## Matriz histórica
+
 Cada linha liga uma evidência ao princípio reutilizável, ao procedimento, a um exemplo novo e a um cenário de aceitação. Os exemplos não reencenam como fatos os projetos históricos. A ligação é uma proposta de aplicação aprovada no método atual; a classificação histórica permanece visível.
 
 | Evidência e fonte | Classe e limite | Preferência ou princípio formalizado | Procedimento | Exemplo | Teste |
