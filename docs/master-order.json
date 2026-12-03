@@ -1,0 +1,310 @@
+{
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "entrada",
+      "path": "README.md",
+      "title": "Apresentação"
+    },
+    {
+      "id": "navegacao",
+      "path": "docs/navigation.md",
+      "title": "Navegação"
+    },
+    {
+      "id": "inicio",
+      "path": "nucleo/inicio.md",
+      "title": "Início comum"
+    },
+    {
+      "id": "contrato",
+      "path": "nucleo/contrato.md",
+      "title": "Contrato de evidência"
+    },
+    {
+      "id": "perfil",
+      "path": "perfil/perfil-funcional.md",
+      "title": "Perfil funcional"
+    },
+    {
+      "id": "m01",
+      "path": "metodos/01-iniciar.md",
+      "title": "Iniciar"
+    },
+    {
+      "id": "m02",
+      "path": "metodos/02-pesquisar.md",
+      "title": "Pesquisar"
+    },
+    {
+      "id": "m03",
+      "path": "metodos/03-comparar.md",
+      "title": "Comparar"
+    },
+    {
+      "id": "m04",
+      "path": "metodos/04-decidir.md",
+      "title": "Decidir"
+    },
+    {
+      "id": "m05",
+      "path": "metodos/05-decompor.md",
+      "title": "Decompor"
+    },
+    {
+      "id": "m06",
+      "path": "metodos/06-executar.md",
+      "title": "Executar"
+    },
+    {
+      "id": "m07",
+      "path": "metodos/07-verificar.md",
+      "title": "Verificar"
+    },
+    {
+      "id": "m08",
+      "path": "metodos/08-documentar.md",
+      "title": "Documentar"
+    },
+    {
+      "id": "m09",
+      "path": "metodos/09-retomar.md",
+      "title": "Retomar"
+    },
+    {
+      "id": "m10",
+      "path": "metodos/10-encerrar.md",
+      "title": "Encerrar"
+    },
+    {
+      "id": "dominio-1",
+      "path": "dominios/pesquisa.md",
+      "title": "Domínio: pesquisa"
+    },
+    {
+      "id": "dominio-2",
+      "path": "dominios/organizacao-pessoal.md",
+      "title": "Domínio: organizacao-pessoal"
+    },
+    {
+      "id": "dominio-3",
+      "path": "dominios/estudos.md",
+      "title": "Domínio: estudos"
+    },
+    {
+      "id": "dominio-4",
+      "path": "dominios/documentos-obsidian.md",
+      "title": "Domínio: documentos-obsidian"
+    },
+    {
+      "id": "dominio-5",
+      "path": "dominios/software.md",
+      "title": "Domínio: software"
+    },
+    {
+      "id": "dominio-6",
+      "path": "dominios/infraestrutura.md",
+      "title": "Domínio: infraestrutura"
+    },
+    {
+      "id": "modelo-1",
+      "path": "templates/ficha-atomica.md",
+      "title": "Modelo: ficha-atomica"
+    },
+    {
+      "id": "modelo-2",
+      "path": "templates/estado-projeto.md",
+      "title": "Modelo: estado-projeto"
+    },
+    {
+      "id": "modelo-3",
+      "path": "templates/pesquisa.md",
+      "title": "Modelo: pesquisa"
+    },
+    {
+      "id": "modelo-4",
+      "path": "templates/comparacao.md",
+      "title": "Modelo: comparacao"
+    },
+    {
+      "id": "modelo-5",
+      "path": "templates/decisao.md",
+      "title": "Modelo: decisao"
+    },
+    {
+      "id": "modelo-6",
+      "path": "templates/cobertura.md",
+      "title": "Modelo: cobertura"
+    },
+    {
+      "id": "modelo-7",
+      "path": "templates/entrega.md",
+      "title": "Modelo: entrega"
+    },
+    {
+      "id": "exemplo-1",
+      "path": "exemplos/01-pesquisa.md",
+      "title": "Exemplo: pesquisa"
+    },
+    {
+      "id": "exemplo-2",
+      "path": "exemplos/02-organizacao.md",
+      "title": "Exemplo: organizacao"
+    },
+    {
+      "id": "exemplo-3",
+      "path": "exemplos/03-estudos.md",
+      "title": "Exemplo: estudos"
+    },
+    {
+      "id": "exemplo-4",
+      "path": "exemplos/04-documentos.md",
+      "title": "Exemplo: documentos"
+    },
+    {
+      "id": "exemplo-5",
+      "path": "exemplos/05-software.md",
+      "title": "Exemplo: software"
+    },
+    {
+      "id": "exemplo-6",
+      "path": "exemplos/06-infraestrutura.md",
+      "title": "Exemplo: infraestrutura"
+    },
+    {
+      "id": "exemplo-7",
+      "path": "exemplos/07-aceitacao.md",
+      "title": "Exemplo: aceitacao"
+    },
+    {
+      "id": "fixture",
+      "path": "exemplos/fixtures/catalogo.md",
+      "title": "Fixture de links"
+    },
+    {
+      "id": "projeto-ia",
+      "path": "projetos/ecossistema-ia.md",
+      "title": "Contexto: ecossistema IA"
+    },
+    {
+      "id": "projeto-shopify",
+      "path": "projetos/shopify.md",
+      "title": "Contexto: Shopify"
+    },
+    {
+      "id": "fontes",
+      "path": "fontes/README.md",
+      "title": "Fontes e cobertura"
+    },
+    {
+      "id": "matriz",
+      "path": "fontes/matriz.md",
+      "title": "Matriz de evidências"
+    },
+    {
+      "id": "f01",
+      "path": "fontes/F01.md",
+      "title": "Fonte F01"
+    },
+    {
+      "id": "f02",
+      "path": "fontes/F02.md",
+      "title": "Fonte F02"
+    },
+    {
+      "id": "f03",
+      "path": "fontes/F03.md",
+      "title": "Fonte F03"
+    },
+    {
+      "id": "f04",
+      "path": "fontes/F04.md",
+      "title": "Fonte F04"
+    },
+    {
+      "id": "f05",
+      "path": "fontes/F05.md",
+      "title": "Fonte F05"
+    },
+    {
+      "id": "f06",
+      "path": "fontes/F06.md",
+      "title": "Fonte F06"
+    },
+    {
+      "id": "f07",
+      "path": "fontes/F07.md",
+      "title": "Fonte F07"
+    },
+    {
+      "id": "f08",
+      "path": "fontes/F08.md",
+      "title": "Fonte F08"
+    },
+    {
+      "id": "f09",
+      "path": "fontes/F09.md",
+      "title": "Fonte F09"
+    },
+    {
+      "id": "f10",
+      "path": "fontes/F10.md",
+      "title": "Fonte F10"
+    },
+    {
+      "id": "f11",
+      "path": "fontes/F11.md",
+      "title": "Fonte F11"
+    },
+    {
+      "id": "f12",
+      "path": "fontes/F12.md",
+      "title": "Fonte F12"
+    },
+    {
+      "id": "decisoes",
+      "path": "evolucao/decisoes.md",
+      "title": "Decisões"
+    },
+    {
+      "id": "propostas",
+      "path": "evolucao/propostas.md",
+      "title": "Propostas"
+    },
+    {
+      "id": "manutencao",
+      "path": "evolucao/manutencao.md",
+      "title": "Manutenção e recuperação"
+    },
+    {
+      "id": "arquitetura",
+      "path": "docs/architecture.md",
+      "title": "Arquitetura"
+    },
+    {
+      "id": "capacidades",
+      "path": "docs/feature-map.md",
+      "title": "Mapa de capacidades"
+    },
+    {
+      "id": "integracoes",
+      "path": "docs/integracao-codex-obsidian.md",
+      "title": "Integrações"
+    },
+    {
+      "id": "validacao",
+      "path": "evolucao/validacao.md",
+      "title": "Validação"
+    },
+    {
+      "id": "retomada",
+      "path": "RETOMADA.md",
+      "title": "Cartão de retomada"
+    },
+    {
+      "id": "historico",
+      "path": "CHANGELOG.md",
+      "title": "Histórico"
+    }
+  ]
+}

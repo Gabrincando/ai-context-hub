@@ -1,0 +1,20 @@
+# Mapa de capacidades
+
+ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo: biblioteca 1.0.0. Estado: implementado, execução registrada separadamente. Origem: [F09](../fontes/F09.md).
+
+| Necessidade | Entrada canônica | Evidência de origem | Verificação |
+|---|---|---|---|
+| Começar projeto | [M01](../metodos/01-iniciar.md) | F01, F02, F09 | AC01 |
+| Investigar | [M02](../metodos/02-pesquisar.md) | F03, F05, F10 | AC04, AC08 |
+| Comparar | [M03](../metodos/03-comparar.md) | F03, F06, F08, F11 | AC03, AC04 |
+| Escolher e revisar | [M04](../metodos/04-decidir.md) | F05, F09 | AC03 |
+| Dividir trabalho | [M05](../metodos/05-decompor.md) | F01, F02, F12 | AC02, AC09 |
+| Aplicar uma mudança | [M06](../metodos/06-executar.md) | F01, F04, F06 | AC05, AC06 |
+| Verificar | [M07](../metodos/07-verificar.md) | F03, F04, F09 | AC08, AC10 |
+| Consolidar | [M08](../metodos/08-documentar.md) | F01, F02, F12 | AC05 |
+| Retomar | [M09](../metodos/09-retomar.md) | F01, F02, F04 | AC02, AC06 |
+| Entregar e encerrar | [M10](../metodos/10-encerrar.md) | F02, F06, F09 | AC05, AC08 |
+| Adaptar execução | [Perfil funcional](../perfil/perfil-funcional.md) | F05, F07, F12 | AC07 |
+| Reunir mestre e recuperar | [Manutenção](../evolucao/manutencao.md) | F01, F04, F09 | testes Python, AC10 |
+
+Os prompts e rubricas estão em [aceitação](../exemplos/07-aceitacao.md); resultados efetivamente obtidos ficam em [validação](../evolucao/validacao.md). Um vínculo nesta tabela expressa cobertura planejada, não aprovação automática do teste.

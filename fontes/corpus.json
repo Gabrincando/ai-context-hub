@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-03",
+  "timezone": "America/Sao_Paulo",
+  "snapshot_totals": {
+    "sources": 12,
+    "pages": 14,
+    "turns": 49
+  },
+  "coverage_note": "Contagens referem-se aos turnos retornados no snapshot de auditoria, não à leitura integral de anexos, resultados de ferramentas, páginas externas ou mensagens posteriores. Fontes históricas não concedem permissões atuais.",
+  "sources": [
+    {
+      "id": "F01",
+      "title": "Configurar Ecossistema_Geral-IA_Streaming_CloudGaming_Self-…",
+      "thread_id": "6b10ad60-297c-83e8-858e-7f3c9d2bb028",
+      "host": "durable",
+      "pages": 3,
+      "turns": 19,
+      "path": "fontes/F01.md",
+      "coverage": "Auditoria delegada do recorte de 19 turnos em três páginas; síntese usa mensagens e turnos de evidência identificados pelo coordenador.",
+      "limitations": ["Título literal contém reticência e não foi completado.", "Artefatos, sistemas e resultados históricos não foram revalidados nesta etapa editorial.", "Regras de infraestrutura e autorizações permanecem no escopo de origem."]
+    },
+    {
+      "id": "F02",
+      "title": "Configurar Shopify",
+      "thread_id": "6b10d796-a45c-83e9-8ac5-9e573b4d5022",
+      "host": "durable",
+      "pages": 1,
+      "turns": 3,
+      "path": "fontes/F02.md",
+      "coverage": "Auditoria delegada de três turnos; dois turnos principais têm identificadores reproduzidos na ficha.",
+      "limitations": ["Identificador do terceiro turno não foi incluído no relatório de evidências desta ficha.", "Estado atual de lojas, repositório, proposta de alteração e validações não foi reconferido.", "Transferência do método não transfere permissões históricas."]
+    },
+    {
+      "id": "F03",
+      "title": "Analisar hardware para modelos de IA",
+      "thread_id": "01a21187-58ae-7ed1-892a-a2ceef55c5c2",
+      "host": "local",
+      "pages": 1,
+      "turns": 2,
+      "path": "fontes/F03.md",
+      "coverage": "Quatro mensagens do usuário lidas integralmente no retorno; respostas e comentários pertinentes examinados; hasMore=false.",
+      "limitations": ["Resultados de ferramentas excluídos; vídeos, links e entregas históricas não reabertos.", "O relato antigo descreve metadados de treze vídeos e algumas transcrições, não visualização integral.", "Hardware e medições não representam inventário atual reconfirmado."]
+    },
+    {
+      "id": "F04",
+      "title": "Auditar e reorganizar chats",
+      "thread_id": "01a119c2-f03b-73a3-a938-b0e87ff61397",
+      "host": "local",
+      "pages": 1,
+      "turns": 5,
+      "path": "fontes/F04.md",
+      "coverage": "Oito mensagens do usuário lidas integralmente no retorno; planos e comentários pertinentes examinados; hasMore=false.",
+      "limitations": ["OpenAI-export.zip, backups, anexos e resultados de ferramentas não inspecionados nesta auditoria.", "Um evento de compactação identificado sem uso como prova independente.", "Contagens e hashes históricos não foram reproduzidos; orientação posterior de planejamento deve ser preservada."]
+    },
+    {
+      "id": "F05",
+      "title": "Sintetizar dúvidas sobre carreiras",
+      "thread_id": "01a11e45-8301-7cb2-9e62-056be75a2670",
+      "host": "local",
+      "pages": 1,
+      "turns": 3,
+      "path": "fontes/F05.md",
+      "coverage": "Oito mensagens do usuário lidas integralmente no retorno; finais e comentários pertinentes examinados; hasMore=false.",
+      "limitations": ["Artigos originais, páginas externas, prévia de imagem e arquivos publicados não reabertos.", "Três eventos de compactação identificados sem substituição das mensagens diretas.", "A ficha retém apenas método funcional e omite informações pessoais sensíveis desnecessárias."]
+    },
+    {
+      "id": "F06",
+      "title": "Refazer perfis de áudio técnico",
+      "thread_id": "01a0da1f-48bb-76c3-8dc4-b7168bc72e4b",
+      "host": "local",
+      "pages": 1,
+      "turns": 4,
+      "path": "fontes/F06.md",
+      "coverage": "Auditoria delegada das mensagens do usuário e finais retornadas; hasMore=false.",
+      "limitations": ["Resultados de ferramentas excluídos; conversa externa e imagens não lidas.", "Histórico relata três imagens originais indisponíveis.", "Arquivos, firmware, medições e aplicação acústica não foram verificados agora."]
+    },
+    {
+      "id": "F07",
+      "title": "Planejar caldo nutritivo diário",
+      "thread_id": "01a0dadd-1843-7ea0-acbd-58d6dc92a4c5",
+      "host": "local",
+      "pages": 1,
+      "turns": 1,
+      "path": "fontes/F07.md",
+      "coverage": "Auditoria delegada do único pedido retornado; turno failed; hasMore=false.",
+      "limitations": ["Não houve receita, cálculo, planilha ou entrega concluída comprovada.", "Materiais pessoais e de saúde referidos não foram consultados.", "Requisitos de formato e esforço são intenções daquele projeto, não resultado validado."]
+    },
+    {
+      "id": "F08",
+      "title": "Compare fones Soundcore e QCY",
+      "thread_id": "01a0dd95-901c-7433-8c66-310eef0403fa",
+      "host": "local",
+      "pages": 1,
+      "turns": 2,
+      "path": "fontes/F08.md",
+      "coverage": "Auditoria delegada dos pedidos e respostas retornados; hasMore=false.",
+      "limitations": ["Links, preços, disponibilidade e medições não revalidados.", "Metodologia do assistente não foi tratada como preferência global confirmada.", "Cobertura de turnos não equivale a leitura integral dos materiais de produto."]
+    },
+    {
+      "id": "F09",
+      "title": "Adicionar repositório de contexto",
+      "thread_id": "01a239dc-5423-7573-8d8e-1cf238c454a3",
+      "host": "local",
+      "pages": 1,
+      "turns": 3,
+      "path": "fontes/F09.md",
+      "coverage": "Snapshot de três turnos anterior à implantação; dois turnos de evidência identificados na ficha; autorização posterior registrada separadamente.",
+      "limitations": ["Mensagens posteriores não integram a contagem deste snapshot.", "Identificador da autorização posterior não foi inventado.", "Base documental não comprova carregamento automático nem acesso integral por agentes."]
+    },
+    {
+      "id": "F10",
+      "title": "Avaliar segurança de chás fumados",
+      "thread_id": "01a11928-52e1-7c31-8051-6476c6386878",
+      "host": "local",
+      "pages": 1,
+      "turns": 3,
+      "path": "fontes/F10.md",
+      "coverage": "Auditoria delegada de três turnos, com distinção entre mensagens diretas e prévia externa parcial; hasMore=false.",
+      "limitations": ["Prévia do chat 6ac6bfc1-479c-83e9-97d0-e145a3d98261 não é texto integral.", "Imagem original, notas finais e fontes externas não reabertas.", "Publicação histórica relatada, sem verificação atual; nenhuma orientação pessoal de saúde foi incorporada ao método."]
+    },
+    {
+      "id": "F11",
+      "title": "Avaliar pratos nutritivos do cardápИ",
+      "thread_id": "01a11975-f35f-7980-abab-8f9e7f686082",
+      "host": "local",
+      "pages": 1,
+      "turns": 1,
+      "path": "fontes/F11.md",
+      "coverage": "Auditoria delegada do único turno retornado, interrupted; hasMore=false.",
+      "limitations": ["Título preservado literalmente, inclusive o caractere final И.", "Sem resposta final conclusiva ou publicação comprovada.", "Sem anexos diretos retornados; isso não prova leitura integral da base anterior."]
+    },
+    {
+      "id": "F12",
+      "title": "Criar plano de estudos de 6 meses",
+      "thread_id": "01a0a927-3648-7d13-baf2-250b97bb6a59",
+      "host": "local",
+      "pages": 1,
+      "turns": 3,
+      "path": "fontes/F12.md",
+      "coverage": "Auditoria delegada de três turnos com mensagens diretas, prévia parcial e relatos do assistente classificados; hasMore=false.",
+      "limitations": ["Prévia do chat 6aaa2900-f8b8-83e9-8bbf-eed5e2ed380b não equivale à leitura integral.", "Anexo HTML do curso não reaberto.", "Quantidades de seções, unidades e páginas são relatos antigos; ficha com campos específicos é formalização, não exigência literal integral do usuário."]
+    }
+  ]
+}
