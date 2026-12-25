@@ -1,6 +1,12 @@
 # Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1, 1.1.0 e 1.2.0. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1, 1.1.0, 1.2.0 e 1.2.1. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+
+## Correção da prova e retomada em 25/12/2026
+
+A revisão 1.2.0 foi relida nos dois destinos. A restauração em outro diretório do mesmo PC conferiu os 94 arquivos do repositório, 1.642 links locais e o primeiro resultado de quinze consultas por cópia. Os 22 arquivos da coleção técnica correspondiam aos do cofre. Uma cópia para consulta, com 32 arquivos declarados além do manifesto, reproduziu as duas séries e a comparação com SQLite.
+
+O Hub revisou a documentação e identificou uma perda de informação. O verificador de 1.2.0 produziu a mesma saída para dois valores negados distintos. A [correção da revisão 1.2.1](../docs/base-portatil/18-concorrencia.md) passou em 16 casos com ordem direta e inversa. Dois processos Python sucessivos testaram a retomada em SQLite local. Os controles de acesso e o destino eram simulados. A demonstração não abrange credenciais, serviço real, falha em trânsito ou máquina diferente.
 
 ## Recuperação e conferência de vigência em 25/12/2026
 

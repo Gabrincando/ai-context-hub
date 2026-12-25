@@ -2,7 +2,7 @@
 
 ID: MASTER-001
 
-Versão documental: 1.2.0. Edição gerada; edite os capítulos canônicos.
+Versão documental: 1.2.1. Edição gerada; edite os capítulos canônicos.
 
 Esta edição reúne o método completo. Para execução seletiva, use [navegação](docs/navigation.md) e [retomada](RETOMADA.md).
 
@@ -122,7 +122,7 @@ O modo `build` escreve apenas `PLANO-MESTRE.md`. `check` não altera capítulos.
 
 ### Fonte oficial e limites
 
-Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente **1.2.0**, de **25/12/2026**, sucessora da edição 1.1.0. A correção do ensaio de leitura está no [diagnóstico do CLI](<evolucao/debug-cli-2026-12-03.md>).
+Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente **1.2.1**, de **25/12/2026**, sucessora da edição 1.2.0. A correção do ensaio de leitura está no [diagnóstico do CLI](<evolucao/debug-cli-2026-12-03.md>).
 
 As adaptações funcionais foram selecionadas para este repositório; detalhes pessoais sensíveis permanecem nas fontes. A publicação do método não torna disponíveis anexos privados nem concede permissões a outros projetos. Os cadastros de [ecossistema](<projetos/ecossistema-ia.md>) e [Shopify](<projetos/shopify.md>) apontam para suas fontes de estado, sem duplicá-las.
 
@@ -134,7 +134,7 @@ Fonte editável: [docs/navigation.md](docs/navigation.md).
 
 ## Navegação — ai-context-hub
 
-ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Versão documental 1.2.0, com comprovações em [validação](<evolucao/validacao.md>). Origem: [F09](<fontes/F09.md>).
+ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Versão documental 1.2.1, com comprovações em [validação](<evolucao/validacao.md>). Origem: [F09](<fontes/F09.md>).
 
 ### Comece pelo que precisa fazer
 
@@ -188,7 +188,7 @@ Fonte editável: [docs/base-portatil/00-inicio.md](docs/base-portatil/00-inicio.
 
 ## Base portátil de IA
 
-ID: BPI-000 · Edição documental 1.2.0 · 25/12/2026
+ID: BPI-000 · Edição documental 1.2.1 · 25/12/2026
 
 **Para retomar em dois minutos**, abra [as decisões e seus motivos](<docs/base-portatil/17-revisoes.md>). Para planejar o sistema, use [os requisitos do diagrama](<docs/base-portatil/10-diagrama.md>). Para localizar um trecho sem modelo, use [a consulta local](<docs/base-portatil/20-consulta.md>).
 
@@ -221,8 +221,8 @@ Para responder “qual regra vale hoje?”, encontre a revisão vigente na fonte
 ### O que os ensaios mudaram
 
 - **Busca.** O BM25 por ficha recuperou uma fonte esperada no trio em 22/24 consultas iniciais e 11/12 consultas adicionais. Os trigramas chegaram a 23/24 e 10/12. Manter os dois como alternativas mensuráveis. Ainda falta testar vetores com o mesmo controle.
-- **Resposta.** Um campo preparado antecipadamente escondia uma atribuição indevida. Ao retirar essa pista, foi possível testar valor, negação e condição de entrada em uma gramática pequena. A resposta geral em linguagem natural continua em avaliação.
-- **Continuidade.** Uma simulação conservou um único efeito após interromper a etapa do recibo. Outra exercitou duas conexões concorrentes e preservou a pausa de uma frente. O teste foi local e não demonstra garantia entre máquinas.
+- **Resposta.** Um campo preparado antecipadamente escondia uma atribuição indevida. Ao retirar essa pista, foi possível testar valor, negação e condição de entrada em uma gramática pequena. O [teste da negação](<docs/base-portatil/18-concorrencia.md>) agora registra o valor negado e o trecho exato. A resposta geral em linguagem natural continua em avaliação.
+- **Continuidade.** Uma simulação conservou um único efeito após interromper a etapa do recibo. Outra exercitou duas conexões concorrentes e preservou a pausa de uma frente. Dois processos sucessivos preservaram uma reserva enquanto o acesso estava bloqueado. Foram controles simulados em um único computador.
 
 **Próxima decisão de projeto.** Escolher as vistas e os cenários de aceite do sistema a partir dos [três percursos](<docs/base-portatil/10-diagrama.md>). A primeira versão deve demonstrar que uma pessoa consegue reencontrar uma decisão, a justificativa e a fonte sem depender da conversa anterior. Permanecem para outra etapa a implantação dos serviços, a escolha dos modelos e a ativação de rotinas contínuas.
 
@@ -2500,7 +2500,7 @@ Os dez cenários estão em [Aceitação do método](<exemplos/07-aceitacao.md>):
 
 ### Complemento de 25/12/2026
 
-A [revisão de pesquisa e continuidade](<docs/base-portatil/17-revisoes.md>) documenta as orientações posteriores sobre fila, separação de projetos, prazo ou meta, publicação em dois destinos e atualização da mesma ideia. Ligação aos métodos M02, M05, M06 e M07. A revisão posterior no mesmo dia acrescenta a regra por origem de BPI-017/D06 e o teste de vigência de BPI-017/D08. As leituras BPI-012/E01 a BPI-012/E30 têm numeração local à coleção técnica. A matriz histórica E01–E24, o manifesto original F01–F12 e os totais do levantamento de 03/12/2026 permanecem intactos.
+A [revisão de pesquisa e continuidade](<docs/base-portatil/17-revisoes.md>) documenta as orientações posteriores sobre fila, separação de projetos, prazo ou meta, publicação em dois destinos e atualização da mesma ideia. Ligação aos métodos M02, M05, M06 e M07. A revisão posterior no mesmo dia acrescenta a regra por origem de BPI-017/D06 e o teste de vigência de BPI-017/D08. O parecer r4 provocou uma correção de BPI-017/D02 e uma prova complementar de BPI-017/D04 em [BPI-018](<docs/base-portatil/18-concorrencia.md>). As leituras BPI-012/E01 a BPI-012/E30 têm numeração local à coleção técnica. A matriz histórica E01–E24, o manifesto original F01–F12 e os totais do levantamento de 03/12/2026 permanecem intactos.
 
 ### Regras de manutenção
 
@@ -3063,9 +3063,11 @@ O Obsidian contém um guia de acesso e links. O protocolo global do Codex conté
 
 A versão documental 1.0.1 registra a correção do ambiente de teste; o protocolo global continua na versão aprovada 1.0.0, pois seus sete passos não mudaram. No ensaio CLI Windows, o processo seleciona explicitamente o sandbox já provisionado quando ignora config.toml. A leitura usa cmdlets padrão e transporte JSON com escapes Unicode para preservar acentos; essa representação não executa conteúdo nem altera o arquivo. Detalhes e limites ficam no [diagnóstico](<evolucao/debug-cli-2026-12-03.md>), não nas regras pessoais permanentes.
 
-### Coleção técnica da revisão 1.2.0
+### Coleção técnica da revisão 1.2.1
 
 A [coleção portátil](<docs/base-portatil/00-inicio.md>) usa 21 notas Markdown com identificadores BPI e [inventário de bytes e hashes](<docs/base-portatil/catalogo.json>). O mestre incorpora a entrada da coleção e referencia os anexos por caminho. O exemplo de consulta funciona com a pasta completa em um destino autorizado. Mudanças nas notas exigem revalidar o catálogo e os testes afetados. Manter os ensaios congelados com a versão de suas entradas.
+
+O [ensaio integrado de retomada](<docs/base-portatil/18-concorrencia.md>) trata a decisão vigente, a regra de acesso, a reserva e o recibo como informações distintas. A prova inclui o valor, o sinal da afirmação, a condição e o trecho de origem. A continuação de um trabalho depende da leitura atual de seus controles. Duas instâncias Python sucessivas compartilham somente o estado de ensaio no disco e a comunicação local com o coordenador. A aplicação de permissões reais e a entrega por um serviço externo continuam como requisitos do projeto.
 
 O Obsidian recebe a mesma coleção para consulta, preservando sua navegação manual. GitHub continua oficial para o método. Credenciais, livros, autorizações e detalhes operacionais de recebimento não entram na coleção. O projeto de origem guarda os comprovantes por destino. O [roteiro de portabilidade](<docs/base-portatil/07-portabilidade.md>) distingue leitura, recuperação de índice e assistência opcional. O protocolo global e as permissões de ferramentas não mudaram nesta revisão.
 
@@ -3106,7 +3108,7 @@ Fonte editável: [docs/feature-map.md](docs/feature-map.md).
 
 ## Mapa de capacidades
 
-ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1.2.0. A execução fica registrada separadamente das propostas. Origem: [F09](<fontes/F09.md>).
+ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1.2.1. A execução fica registrada separadamente das propostas. Origem: [F09](<fontes/F09.md>).
 
 | Necessidade | Entrada canônica | Evidência de origem | Verificação |
 |---|---|---|---|
@@ -3128,6 +3130,7 @@ ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1
 | Retomar trabalho por prazo ou meta | [M06](<metodos/06-executar.md>) e [operação](<docs/base-portatil/05-operacao.md>) | BPI-017/D04 e D06 | [Efeito e recibo](<docs/base-portatil/16-refutacao.md>) |
 | Resolver uma decisão substituída | [Busca](<docs/base-portatil/03-busca.md>) e [revisões](<docs/base-portatil/17-revisoes.md>) | BPI-017/D08 | [Sete versões e uma resposta antiga no topo](<docs/base-portatil/07-portabilidade.md>) |
 | Conferir a obra segundo a origem real | [Seleção e recebimento](<docs/base-portatil/09-aquisicao.md>) | BPI-017/D06 | Três cenários de origem, inclusive procedência incerta |
+| Conservar o valor negado e retomar sem repetir | [Decisões e evidência](<docs/base-portatil/17-revisoes.md>) | BPI-017/D02, D04 e D08 | [Trecho, condição, dois processos e bloqueios](<docs/base-portatil/18-concorrencia.md>) |
 | Recriar a consulta offline | [Portabilidade](<docs/base-portatil/07-portabilidade.md>) | BPI-017/D01 | [Inventário e busca](<docs/base-portatil/20-consulta.md>) |
 
 Os prompts e rubricas estão em [aceitação](<exemplos/07-aceitacao.md>); resultados efetivamente obtidos ficam em [validação](<evolucao/validacao.md>). Um vínculo nesta tabela expressa cobertura planejada, não aprovação automática do teste.
@@ -3180,7 +3183,13 @@ Fonte editável: [evolucao/validacao.md](evolucao/validacao.md).
 
 ## Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1, 1.1.0 e 1.2.0. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](<fontes/F09.md>) e continuação autorizada em 03/12/2026.
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1, 1.1.0, 1.2.0 e 1.2.1. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](<fontes/F09.md>) e continuação autorizada em 03/12/2026.
+
+### Correção da prova e retomada em 25/12/2026
+
+A revisão 1.2.0 foi relida nos dois destinos. A restauração em outro diretório do mesmo PC conferiu os 94 arquivos do repositório, 1.642 links locais e o primeiro resultado de quinze consultas por cópia. Os 22 arquivos da coleção técnica correspondiam aos do cofre. Uma cópia para consulta, com 32 arquivos declarados além do manifesto, reproduziu as duas séries e a comparação com SQLite.
+
+O Hub revisou a documentação e identificou uma perda de informação. O verificador de 1.2.0 produziu a mesma saída para dois valores negados distintos. A [correção da revisão 1.2.1](<docs/base-portatil/18-concorrencia.md>) passou em 16 casos com ordem direta e inversa. Dois processos Python sucessivos testaram a retomada em SQLite local. Os controles de acesso e o destino eram simulados. A demonstração não abrange credenciais, serviço real, falha em trânsito ou máquina diferente.
 
 ### Recuperação e conferência de vigência em 25/12/2026
 
@@ -3303,7 +3312,7 @@ Finalidade: orientar manutenção e retomada do hub em uma leitura curta.
 
 ### Estado atual
 
-- Edição documental 1.2.0, de 25/12/2026. [Base portátil de IA](<docs/base-portatil/00-inicio.md>) e [decisões justificadas](<docs/base-portatil/17-revisoes.md>).
+- Edição documental 1.2.1, de 25/12/2026. [Base portátil de IA](<docs/base-portatil/00-inicio.md>) e [decisões justificadas](<docs/base-portatil/17-revisoes.md>).
 - Mudança posterior à primeira publicação do dia · [conferência de livros por origem](<docs/base-portatil/09-aquisicao.md>) e [ensaio de revisão ausente entre os resultados](<docs/base-portatil/07-portabilidade.md>). Aplique a decisão vigente e preserve as anteriores como histórico.
 - Próximo uso previsto pelo titular — abrir [os requisitos do diagrama](<docs/base-portatil/10-diagrama.md>) e selecionar as vistas e testes do sistema em planejamento próprio. A instalação de componentes e as permissões continuam separadas.
 - Ao retomar a manutenção, verificar revisão e comprovantes por destino. A entrada local de uma implantação anterior pode estar defasada. O estado de mídia pertence ao acervo.
@@ -3345,6 +3354,10 @@ Fonte editável: [CHANGELOG.md](CHANGELOG.md).
 ## Histórico de versões
 
 ID: EVO-003
+
+### 1.2.1 — 25/12/2026
+
+O quarto parecer identificou que o teste de exclusão podia ignorar qual valor havia sido negado. A [correção](<docs/base-portatil/18-concorrencia.md>) preserva valor, sinal, condição e trecho. O ensaio usa dados fictícios para testar uma retomada em dois processos locais, com pausa, revogação, reserva e observador simulados. A [comparação da busca](<docs/base-portatil/19-novas-perguntas.md>) distingue o empate no primeiro lugar da inversão na cobertura dos três primeiros. O [planejamento](<docs/base-portatil/10-diagrama.md>) registra as condições que impediriam a implantação. Nenhum serviço contínuo foi ativado.
 
 ### 1.2.0 — 25/12/2026
 

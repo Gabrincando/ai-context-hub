@@ -2,6 +2,10 @@
 
 ID: EVO-003
 
+## 1.2.1 — 25/12/2026
+
+O quarto parecer identificou que o teste de exclusão podia ignorar qual valor havia sido negado. A [correção](docs/base-portatil/18-concorrencia.md) preserva valor, sinal, condição e trecho. O ensaio usa dados fictícios para testar uma retomada em dois processos locais, com pausa, revogação, reserva e observador simulados. A [comparação da busca](docs/base-portatil/19-novas-perguntas.md) distingue o empate no primeiro lugar da inversão na cobertura dos três primeiros. O [planejamento](docs/base-portatil/10-diagrama.md) registra as condições que impediriam a implantação. Nenhum serviço contínuo foi ativado.
+
 ## 1.2.0 — 25/12/2026
 
 O titular dispensou a verificação antivírus somente para livros baixados da Z-Library. O [procedimento por origem](docs/base-portatil/09-aquisicao.md) preserva a conferência local de integridade, a autorização e o controle de vagas. [D06 e D08](docs/base-portatil/17-revisoes.md) registram o que mudou e a diferença entre encontrar uma passagem e comprovar a decisão em vigor.

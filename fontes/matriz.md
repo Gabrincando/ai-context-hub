@@ -47,7 +47,7 @@ Os dez cenários estão em [Aceitação do método](../exemplos/07-aceitacao.md)
 
 ## Complemento de 25/12/2026
 
-A [revisão de pesquisa e continuidade](../docs/base-portatil/17-revisoes.md) documenta as orientações posteriores sobre fila, separação de projetos, prazo ou meta, publicação em dois destinos e atualização da mesma ideia. Ligação aos métodos M02, M05, M06 e M07. A revisão posterior no mesmo dia acrescenta a regra por origem de BPI-017/D06 e o teste de vigência de BPI-017/D08. As leituras BPI-012/E01 a BPI-012/E30 têm numeração local à coleção técnica. A matriz histórica E01–E24, o manifesto original F01–F12 e os totais do levantamento de 03/12/2026 permanecem intactos.
+A [revisão de pesquisa e continuidade](../docs/base-portatil/17-revisoes.md) documenta as orientações posteriores sobre fila, separação de projetos, prazo ou meta, publicação em dois destinos e atualização da mesma ideia. Ligação aos métodos M02, M05, M06 e M07. A revisão posterior no mesmo dia acrescenta a regra por origem de BPI-017/D06 e o teste de vigência de BPI-017/D08. O parecer r4 provocou uma correção de BPI-017/D02 e uma prova complementar de BPI-017/D04 em [BPI-018](../docs/base-portatil/18-concorrencia.md). As leituras BPI-012/E01 a BPI-012/E30 têm numeração local à coleção técnica. A matriz histórica E01–E24, o manifesto original F01–F12 e os totais do levantamento de 03/12/2026 permanecem intactos.
 
 ## Regras de manutenção
 

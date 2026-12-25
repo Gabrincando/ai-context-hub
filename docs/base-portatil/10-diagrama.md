@@ -89,6 +89,14 @@ As linhas a seguir indicam funções. Uma primeira versão pode agrupar várias 
 
 Usar as vistas do [C4](https://c4model.com/diagrams), o [diagrama de implantação](https://c4model.com/diagrams/deployment), o modelo [arc42](https://arc42.org/overview/) e [registros de decisões de Michael Nygard](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions). Para cada seta, identificar origem, destino, conteúdo, finalidade, permissão, condição de sucesso, repetição permitida e reação à falha. Para cada armazenamento, indicar autoridade, retenção, quem escreve, leitores, observadores secundários e prova de restauração.
 
+## Primeiro cenário integrado para avaliar o desenho
+
+1. Um executor recebe cinco trechos antigos no topo. Falta a fonte de vigência. O fluxo deve pedir a confirmação ausente e declarar a lacuna sem inventar a versão. Restabelecida a autoridade, identificar a revisão e citar a frase, a condição e o valor negado. Se o motivo não foi informado, preservar essa ausência.
+2. Registrar uma intenção e produzir um efeito de teste. Interromper antes do recibo. Um novo executor encontra uma pausa, uma revogação e um destino sob observação incompatível. Cada controle também precisa bastar sozinho. Manter a reserva e permitir que a frente independente continue.
+3. Após nova autorização válida e confirmação do destino, reconciliar primeiro. Registrar as tentativas, conferir quantos efeitos o destino realmente produziu e reler o recibo. Nenhum tratamento automático deve transformar ausência de resposta em licença para reenviar.
+
+O [teste local](18-concorrencia.md) exercitou a passagem de um processo Python a outro em um banco local. Para a implantação, testar também a revogação durante uma chamada, o encerramento abrupto e um serviço remoto cujo efeito ainda não esteja visível. **Impedem a implantação** a quebra de acesso ou de pausa, circulação indevida, versão inventada, certeza sem apoio, duplicação de efeito incerto e perda de controles após a recuperação.
+
 ## Ordem de construção sugerida
 
 1. **Documentos e identidade.** Uma pessoa sem rede encontra a última decisão, uma substituída, o motivo e a prova. Uma mudança manual fica preservada.

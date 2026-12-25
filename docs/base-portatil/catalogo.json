@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "edicao": "1.2.0",
+  "edicao": "1.2.1",
   "data": "2026-12-25",
   "entrada": "00-inicio.md",
   "notas": [
@@ -8,8 +8,8 @@
       "id": "BPI-000",
       "arquivo": "00-inicio.md",
       "titulo": "Base portátil de IA",
-      "bytes": 4078,
-      "sha256": "b4c4afcce27173f50d58794c5a4c3ca5e27e2ba1d3100fbde9ad46b0ef671e7e"
+      "bytes": 4245,
+      "sha256": "fb2e8a4c95eb9d153090c3b4c29a32a653741113b926e693d296a76dc5e48dad"
     },
     {
       "id": "BPI-001",
@@ -78,8 +78,8 @@
       "id": "BPI-010",
       "arquivo": "10-diagrama.md",
       "titulo": "Requisitos para desenhar o sistema do zero",
-      "bytes": 12100,
-      "sha256": "20527b7ffb61a801fb9c1295714209891738f01862a36212afd79f3d76c671ee"
+      "bytes": 13515,
+      "sha256": "9660865a87cd9ebe6a1f2079a371933e8be32203a2663cfe412c214071607408"
     },
     {
       "id": "BPI-011",
@@ -127,22 +127,22 @@
       "id": "BPI-017",
       "arquivo": "17-revisoes.md",
       "titulo": "Decisões e pareceres com histórico",
-      "bytes": 9340,
-      "sha256": "3af135e31331884720d81e79770421e8e6e78e06e316b26b14674d850305c47d"
+      "bytes": 10339,
+      "sha256": "f90221a9d56041f407e4dd7f9ea9a6b23ea451ade27d8437464fa6e3e31e3e41"
     },
     {
       "id": "BPI-018",
       "arquivo": "18-concorrencia.md",
       "titulo": "Quando dois agentes veem o mesmo recibo ausente",
-      "bytes": 11498,
-      "sha256": "3d346633cdb60b008b33bb994c86e240b82b0a2a6740f5a513df0910f351744a"
+      "bytes": 25899,
+      "sha256": "cb5f97f0bd2606efdb9ae1b340ff67f09e8c07dc91346ac7dc163fbf6d59622e"
     },
     {
       "id": "BPI-019",
       "arquivo": "19-novas-perguntas.md",
       "titulo": "Como o índice se saiu com perguntas de outros autores",
-      "bytes": 9685,
-      "sha256": "5af531032f06e30b452b3d122a94ce87d109c141b0893a0f4d240855f1808e1a"
+      "bytes": 9855,
+      "sha256": "ae903d3265b42125ebeaddf2838b2f5db19eeca0847c9a8dc93e397413da9cbe"
     },
     {
       "id": "BPI-020",

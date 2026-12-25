@@ -1,6 +1,6 @@
 # Base portátil de IA
 
-ID: BPI-000 · Edição documental 1.2.0 · 25/12/2026
+ID: BPI-000 · Edição documental 1.2.1 · 25/12/2026
 
 **Para retomar em dois minutos**, abra [as decisões e seus motivos](17-revisoes.md). Para planejar o sistema, use [os requisitos do diagrama](10-diagrama.md). Para localizar um trecho sem modelo, use [a consulta local](20-consulta.md).
 
@@ -33,7 +33,7 @@ Para responder “qual regra vale hoje?”, encontre a revisão vigente na fonte
 ## O que os ensaios mudaram
 
 - **Busca.** O BM25 por ficha recuperou uma fonte esperada no trio em 22/24 consultas iniciais e 11/12 consultas adicionais. Os trigramas chegaram a 23/24 e 10/12. Manter os dois como alternativas mensuráveis. Ainda falta testar vetores com o mesmo controle.
-- **Resposta.** Um campo preparado antecipadamente escondia uma atribuição indevida. Ao retirar essa pista, foi possível testar valor, negação e condição de entrada em uma gramática pequena. A resposta geral em linguagem natural continua em avaliação.
-- **Continuidade.** Uma simulação conservou um único efeito após interromper a etapa do recibo. Outra exercitou duas conexões concorrentes e preservou a pausa de uma frente. O teste foi local e não demonstra garantia entre máquinas.
+- **Resposta.** Um campo preparado antecipadamente escondia uma atribuição indevida. Ao retirar essa pista, foi possível testar valor, negação e condição de entrada em uma gramática pequena. O [teste da negação](18-concorrencia.md) agora registra o valor negado e o trecho exato. A resposta geral em linguagem natural continua em avaliação.
+- **Continuidade.** Uma simulação conservou um único efeito após interromper a etapa do recibo. Outra exercitou duas conexões concorrentes e preservou a pausa de uma frente. Dois processos sucessivos preservaram uma reserva enquanto o acesso estava bloqueado. Foram controles simulados em um único computador.
 
 **Próxima decisão de projeto.** Escolher as vistas e os cenários de aceite do sistema a partir dos [três percursos](10-diagrama.md). A primeira versão deve demonstrar que uma pessoa consegue reencontrar uma decisão, a justificativa e a fonte sem depender da conversa anterior. Permanecem para outra etapa a implantação dos serviços, a escolha dos modelos e a ativação de rotinas contínuas.

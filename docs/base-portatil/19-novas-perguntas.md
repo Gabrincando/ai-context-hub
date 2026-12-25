@@ -2,7 +2,7 @@
 
 ID: BPI-019 · 25/12/2026 · [Início](00-inicio.md) · [Série original](11-ensaio.md) · [Fichas](12-colecao.md) · [Reprodução base](14-reproduzir.md)
 
-**Houve uma inversão.** Na série inicial, os trigramas cobriram mais perguntas entre os três primeiros. Nas 12 novas consultas, o BM25 por ficha foi o método de maior acerto no topo. A observação sustenta manter uma referência textual simples e usar métodos auxiliares conforme a falha. Os resultados variam com o conjunto de perguntas.
+**A ordem entre os dois métodos mudou na cobertura dos três primeiros.** Trigramas e BM25 por ficha alcançaram respectivamente 23/24 e 22/24 na primeira série, depois 10/12 e 11/12 na segunda. Considerando só o primeiro lugar, houve empate em 21/24 na primeira série. O BM25 por ficha passou à frente na segunda, com 11/12 contra 9/12 dos trigramas. A observação sustenta manter uma referência textual simples e usar métodos auxiliares conforme a falha. Os resultados variam com o conjunto de perguntas.
 
 ## Como foi feita a verificação
 

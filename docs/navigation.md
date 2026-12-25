@@ -1,6 +1,6 @@
 # Navegação — ai-context-hub
 
-ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Versão documental 1.2.0, com comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
+ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Versão documental 1.2.1, com comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
 
 ## Comece pelo que precisa fazer
 
