@@ -2,6 +2,12 @@
 
 ID: EVO-003
 
+## 1.2.0 — 25/12/2026
+
+O titular dispensou a verificação antivírus somente para livros baixados da Z-Library. O [procedimento por origem](docs/base-portatil/09-aquisicao.md) preserva a conferência local de integridade, a autorização e o controle de vagas. [D06 e D08](docs/base-portatil/17-revisoes.md) registram o que mudou e a diferença entre encontrar uma passagem e comprovar a decisão em vigor.
+
+O [ensaio de retomada](docs/base-portatil/07-portabilidade.md) mostrou que cinco resultados semelhantes podem omitir a sétima revisão, que era a vigente. Os [requisitos de desenho](docs/base-portatil/10-diagrama.md) agora incluem a fonte de estado responsável por confirmar a revisão. O [registro de validação](evolucao/validacao.md) delimita a prova em um único computador. Mantidos o protocolo global, os programas do repositório e as duas séries originais.
+
 ## 1.1.0 — 25/12/2026
 
 Por solicitação do titular, a [base portátil de IA](docs/base-portatil/00-inicio.md) reúne método, fontes, catálogo bibliográfico, testes reproduzíveis e requisitos para o futuro desenho. A fila de complementos e a organização proporcional das frentes entram em M05. M02, M06 e M07 vinculam busca, retomada e verificação às decisões documentadas. O guia de consulta passa a prever uma cópia alinhada da coleção no Obsidian.

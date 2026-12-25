@@ -45,9 +45,19 @@ A [documentação da revisão auditada, linhas 288–304](https://github.com/roo
 1. Registrar a escolha do titular, a origem conferida, o formato, a versão esperada, o tamanho, o método e a área autorizada. Bloquear destino que seja cofre, pasta final, atalho inseguro ou diretório monitorado em conflito com o procedimento. Conferir também os ancestrais e os serviços que podem ler a pasta. Um caminho que existe no disco não garante isolamento.
 2. Aplicar o controle de cota e obter reserva exclusiva. Receber sob supervisão, com progresso, limites de tamanho, lista prevista, interrupção segura e ausência de visualização automática. Em divergência, reter. Um arquivo aparentemente completo ainda exige conferência.
 3. Inventariar a pasta inteira, incluindo anexos e fluxos adicionais. Comparar tipo real, estrutura, tamanho, estabilidade e SHA-256 de cada arquivo. Registrar se faltar uma referência independente. [ETag HTTP](https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3) identifica uma representação. Sua semântica não equivale necessariamente a [Content-Digest](https://www.rfc-editor.org/rfc/rfc9530.html).
-4. Consultar o [VirusTotal pelo identificador do arquivo](https://docs.virustotal.com/reference/file-info) somente segundo a regra do acervo. Um SHA-256 por arquivo distinto do pedido. Nenhum arquivo, amostra, link de origem, nome, caminho, prefixo em buscador ou pedido de reanálise. Conferir hash, tamanho, data de consulta e data da última análise. Separar mecanismos concluídos, suspeitas, falhas, tempos excedidos e formatos não suportados.
+4. **Aplicar a regra da origem real do arquivo.** Em 25/12/2026, após a primeira revisão desta nota, o titular dispensou os testes de vírus para livros baixados pela **Z-Library**. Nessa hipótese, não fazer testes antivírus nem consultar o VirusTotal. Registrar “dispensado pelo titular para esta origem”. Manter a conferência local de integridade, origem e versão. Para os demais arquivos, observar o procedimento do acervo. Quando ele prescrever a consulta ao [VirusTotal](https://docs.virustotal.com/reference/file-info), utilizar somente o SHA-256 completo, uma vez por arquivo distinto do pedido. Não enviar arquivo, amostra, nome, origem, caminho ou prefixo ao buscador e não pedir reanálise. Separar as datas da consulta e da última análise, as detecções, os mecanismos que concluíram, as suspeitas, as falhas, os tempos excedidos e os formatos sem suporte.
 5. Apresentar o relatório e o conjunto elegível. “Sem relatório” deixa a contagem desconhecida. Ausência de detecções não é garantia de segurança. A decisão de incorporar vem depois do relatório. Um teste limitado só autoriza o teste indicado.
 6. Após aprovação vinculada aos arquivos, revalidar inventário, tamanho, hash, vínculos e destino. Preservar o arquivo no acervo. Atualizar a ficha e o índice de leitura no Obsidian. No repositório privado, manter apenas metadados permitidos e análise própria. Se a ficha falhar, retomar pela ficha, sem repetir a aquisição.
+
+### Três casos para conferir a regra
+
+| Caso de teste | Resultado esperado |
+| --- | --- |
+| O livro veio da Z-Library por um conector permitido ou por um navegador autorizado. | Dispensar testes antivírus e consultas de reputação por hash nas duas rotas. Registrar a dispensa específica. |
+| A ficha apareceu na Z-Library, mas o PDF foi recebido da universidade ou do autor. | Aplicar a regra geral à transferência direta. A descoberta bibliográfica não determina a origem dos bytes. |
+| A procedência é incerta ou o arquivo veio acompanhado de outro item inesperado. | Reter e reconciliar antes de escolher a regra. Não estender a exceção a anexos por associação. |
+
+A dispensa não é um resultado de exame. Também não equivale a “sem relatório”, que é o resultado de uma consulta efetivamente realizada. A orientação não altera a cota ou a aprovação de transferência e incorporação, nem habilita por si uma ferramenta. [Histórico da decisão](17-revisoes.md).
 
 ## Critérios de liberação futura do conector
 

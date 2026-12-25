@@ -19,6 +19,8 @@ python -I -B -S -X utf8 consulta.py ./docs/base-portatil "perda do recibo"
 
 **Como funciona.** A primeira leitura valida as entradas e recompõe um índice em memória. O texto visível de cada linha entra com o título de seção como referência. O programa omite blocos de código, navegação de cabeçalho e URLs de links Markdown. Para identificadores da coleção, a definição na nota de origem aparece antes das menções. Em seguida, a expressão literal recebe prioridade e a pontuação BM25 desempata ou classifica os demais candidatos. Use expressões curtas ou IDs. Uma linha isolada não substitui a passagem completa. Esta ferramenta é diferente do [instrumento da série 1](14-reproduzir.md), que compara métodos sobre 30 fichas com gabaritos fixos.
 
+**Cuidado com a vigência.** A ferramenta ordena candidatos sem decidir qual regra continua em vigor. Uma referência qualificada leva à seção de uma decisão, que pode registrar mais de uma revisão. Confira o trecho completo e a data. O [exercício de sete versões](07-portabilidade.md) mostra uma falha mesmo quando a busca funciona como programado.
+
 **Atualização.** Se uma revisão mudar o inventário legítimo, atualizar a lista explícita e reconstruir o manifesto a partir da nova revisão aceita. Não contornar diferença de hash retirando a checagem. O arquivo de catálogo lista as notas, sem tentar incluir o próprio hash. A prova externa da entrega confere também o catálogo.
 
 ```python

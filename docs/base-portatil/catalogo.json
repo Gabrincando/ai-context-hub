@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "edicao": "1.1.0",
+  "edicao": "1.2.0",
   "data": "2026-12-25",
   "entrada": "00-inicio.md",
   "notas": [
@@ -8,8 +8,8 @@
       "id": "BPI-000",
       "arquivo": "00-inicio.md",
       "titulo": "Base portátil de IA",
-      "bytes": 3693,
-      "sha256": "c5438720769f90e9a0940602b3dd6e61603f16712132b0ad48af767964c6e80b"
+      "bytes": 4078,
+      "sha256": "b4c4afcce27173f50d58794c5a4c3ca5e27e2ba1d3100fbde9ad46b0ef671e7e"
     },
     {
       "id": "BPI-001",
@@ -29,8 +29,8 @@
       "id": "BPI-003",
       "arquivo": "03-busca.md",
       "titulo": "Como encontrar a prova certa",
-      "bytes": 10934,
-      "sha256": "16e389059c5d8f7af45e4b2af1a12140a9224abfaf3f4ce94344a96f88bc34c7"
+      "bytes": 11423,
+      "sha256": "7e62b5b16eb3f828c8bef459f8210a4bd33751f9afab6c45e81917ac4366b122"
     },
     {
       "id": "BPI-004",
@@ -57,8 +57,8 @@
       "id": "BPI-007",
       "arquivo": "07-portabilidade.md",
       "titulo": "Retomar em outra máquina ou com outro agente",
-      "bytes": 9387,
-      "sha256": "51ae73edbbaa92e61f61a4059c929cdfdede1cbbf80d579629bc014177ec0089"
+      "bytes": 16292,
+      "sha256": "60ef47eb299435bb953eb1f2cd792ecc9e02e5532e6490c29575e049e0b1f545"
     },
     {
       "id": "BPI-008",
@@ -71,15 +71,15 @@
       "id": "BPI-009",
       "arquivo": "09-aquisicao.md",
       "titulo": "Selecionar a edição e controlar o recebimento",
-      "bytes": 10103,
-      "sha256": "53b3b04dee573d18c89f6eb6495ed29c9b9885b6e044621fad1fbd5caab48767"
+      "bytes": 11535,
+      "sha256": "ebc07cf0662f4e16e8009441f1eb196fbd575ef81f58019315ec4a18520afb66"
     },
     {
       "id": "BPI-010",
       "arquivo": "10-diagrama.md",
       "titulo": "Requisitos para desenhar o sistema do zero",
-      "bytes": 11518,
-      "sha256": "c912948660c3fccfc46503feca37d9c4166ef4297daa7378517240667b758da0"
+      "bytes": 12100,
+      "sha256": "20527b7ffb61a801fb9c1295714209891738f01862a36212afd79f3d76c671ee"
     },
     {
       "id": "BPI-011",
@@ -127,8 +127,8 @@
       "id": "BPI-017",
       "arquivo": "17-revisoes.md",
       "titulo": "Decisões e pareceres com histórico",
-      "bytes": 8016,
-      "sha256": "91ba70be80f06fdcf70b507bfd2b617e6b0029b7acb54c0d3337e4172332844d"
+      "bytes": 9340,
+      "sha256": "3af135e31331884720d81e79770421e8e6e78e06e316b26b14674d850305c47d"
     },
     {
       "id": "BPI-018",
@@ -148,8 +148,8 @@
       "id": "BPI-020",
       "arquivo": "20-consulta.md",
       "titulo": "Procurar nas 21 notas sem rede",
-      "bytes": 7904,
-      "sha256": "ec034a37ffe7b57a5071bf78df360054fabeaa8d22d96bb698801f64a979c50f"
+      "bytes": 8262,
+      "sha256": "31c6b070f81887cc008da22d170aae0692c2761c8100f09d4bedf69e5129614c"
     }
   ]
 }

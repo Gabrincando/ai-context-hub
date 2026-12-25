@@ -1,6 +1,6 @@
 # Mapa de capacidades
 
-ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1.1.0. A execução fica registrada separadamente das propostas. Origem: [F09](../fontes/F09.md).
+ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1.2.0. A execução fica registrada separadamente das propostas. Origem: [F09](../fontes/F09.md).
 
 | Necessidade | Entrada canônica | Evidência de origem | Verificação |
 |---|---|---|---|
@@ -20,6 +20,8 @@ ID: MAP-001 · Finalidade: localizar comportamento e teste. Escopo da edição 1
 | Localizar prova e reconhecer uma lacuna | [M02](../metodos/02-pesquisar.md) e [verificação](base-portatil/04-verificacao.md) | BPI-017/D02 e D03 | [Duas séries](base-portatil/19-novas-perguntas.md) e [contraprova](base-portatil/15-contraprova.md) |
 | Organizar mensagens novas sem perder a tarefa | [M05](../metodos/05-decompor.md) e [projetos](base-portatil/06-projetos.md) | BPI-017/D05 | [Pausas e fila](base-portatil/18-concorrencia.md) |
 | Retomar trabalho por prazo ou meta | [M06](../metodos/06-executar.md) e [operação](base-portatil/05-operacao.md) | BPI-017/D04 e D06 | [Efeito e recibo](base-portatil/16-refutacao.md) |
+| Resolver uma decisão substituída | [Busca](base-portatil/03-busca.md) e [revisões](base-portatil/17-revisoes.md) | BPI-017/D08 | [Sete versões e uma resposta antiga no topo](base-portatil/07-portabilidade.md) |
+| Conferir a obra segundo a origem real | [Seleção e recebimento](base-portatil/09-aquisicao.md) | BPI-017/D06 | Três cenários de origem, inclusive procedência incerta |
 | Recriar a consulta offline | [Portabilidade](base-portatil/07-portabilidade.md) | BPI-017/D01 | [Inventário e busca](base-portatil/20-consulta.md) |
 
 Os prompts e rubricas estão em [aceitação](../exemplos/07-aceitacao.md); resultados efetivamente obtidos ficam em [validação](../evolucao/validacao.md). Um vínculo nesta tabela expressa cobertura planejada, não aprovação automática do teste.

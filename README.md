@@ -42,6 +42,6 @@ O modo `build` escreve apenas `PLANO-MESTRE.md`. `check` não altera capítulos.
 
 ## Fonte oficial e limites
 
-Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente **1.1.0**, de **25/12/2026**, sucessora da edição 1.0.1. A correção do ensaio de leitura está no [diagnóstico do CLI](evolucao/debug-cli-2026-12-03.md).
+Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente **1.2.0**, de **25/12/2026**, sucessora da edição 1.1.0. A correção do ensaio de leitura está no [diagnóstico do CLI](evolucao/debug-cli-2026-12-03.md).
 
 As adaptações funcionais foram selecionadas para este repositório; detalhes pessoais sensíveis permanecem nas fontes. A publicação do método não torna disponíveis anexos privados nem concede permissões a outros projetos. Os cadastros de [ecossistema](projetos/ecossistema-ia.md) e [Shopify](projetos/shopify.md) apontam para suas fontes de estado, sem duplicá-las.

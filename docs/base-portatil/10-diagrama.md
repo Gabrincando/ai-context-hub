@@ -60,6 +60,8 @@ As linhas a seguir indicam funções. Uma primeira versão pode agrupar várias 
 | --- | --- | --- | --- |
 | Entrada e fila | Pedido, revisão e prioridade → tarefas por projeto. O titular controla pausa e cancelamento. | Reabrir no último evento confirmado. Conservar complementos. | [Ensaio de reabertura](18-concorrencia.md). Interface permanente proposta. |
 | Política e identidade | Escopo, papel, destino e observadores → decisão por ação. | Bloquear a operação afetada. Revogar também resultados derivados. | Procedimentos existentes. Aplicação uniforme proposta. |
+| Vigência da decisão | Identificador estável e fonte de estado → revisão esperada, evidência da escolha e anterior substituída. | Se a revisão faltar, responder apenas pela cópia datada e buscar reconciliação. | [Ensaio com versões fictícias](07-portabilidade.md). |
+| Procedência do arquivo | Origem efetiva, classe do item e regra aplicável → conferências permitidas, exigidas e dispensadas. | Diante de origem desconhecida, reter o item. Revalidar o destino e seus observadores a cada transição importante. | [Três cenários de aceite](09-aquisicao.md). |
 | Catálogo e proveniência | Fonte, versão, direito de uso e passagem → ficha e ligações. | Retomar pelo registro datado, sem inventar acesso. | [Catálogo desta rodada](08-livros.md). |
 | Preparação de conteúdo | Documento autorizado → unidades e metadados. | Manter original autorizado e lista de exclusões. Não indexar item retido. | Amostra de 30 fichas. Processamento amplo não executado. |
 | Índice | Unidades permitidas → texto e eventual vetor. | Recriar e comparar cobertura. | Python e FTS5 testados. Vetores locais fora da rodada. |

@@ -1,6 +1,6 @@
 # Decisões e pareceres com histórico
 
-ID: BPI-017 · Revisão documental 1.1.0 · 25/12/2026 · [Início](00-inicio.md) · [Futuro diagrama](10-diagrama.md)
+ID: BPI-017 · Revisão documental 1.2.0 · 25/12/2026 · [Início](00-inicio.md) · [Futuro diagrama](10-diagrama.md)
 
 **Como usar.** As decisões do titular definem o comportamento desejado e o escopo autorizado. Uma conclusão de ensaio só vale para o conjunto descrito. Parecer técnico não é aprovação de acesso, implantação ou transferência. As revisões abaixo pertencem à mesma ideia sobre continuidade e organização do conhecimento. Os identificadores de conversas, recibos e estados operacionais ficam no registro privado da rodada.
 
@@ -42,9 +42,17 @@ ID: BPI-017 · Revisão documental 1.1.0 · 25/12/2026 · [Início](00-inicio.md
 
 **Evidência da rodada.** Durante o recebimento, um vínculo temporário para uma área de sincronização indicou que um arquivo pode ganhar outro observador depois de gravado. A existência do vínculo não demonstra conclusão de envio remoto. A próxima operação foi suspensa. O requisito de confirmar observadores e circulação do dado passou a integrar o [futuro diagrama](10-diagrama.md). Não registrar dados da conta ou hashes de mídia nesta base de método.
 
+**Complemento posterior em 25/12/2026.** Antes desta decisão, a consulta de reputação pelo SHA-256 era prevista para toda nova mídia. Por orientação explícita do titular, livros baixados da Z-Library ficam dispensados de testes de vírus, inclusive da consulta ao VirusTotal. A alteração depende da origem real do arquivo, qualquer que seja o meio de acesso. O titular não informou um motivo. Permanecem as demais verificações locais e o controle de aquisição. As fontes diretas continuam sob a regra geral. [Três situações de aplicação](09-aquisicao.md).
+
 ### D07 · Parecer progressivo da mesma ideia
 
 **Orientação explícita.** Encaminhar quando uma evidência relevante estiver pronta e complementar o mesmo registro quando houver mudança de conclusão, risco ou pendência. Conservar versões substituídas. Recebimento, leitura da fonte, parecer e implementação correspondem a provas diferentes.
+
+### D08 · Conferir a vigência fora da classificação por semelhança
+
+**Resultado observado.** No [ensaio de retomada](07-portabilidade.md), os cinco resultados mais parecidos eram todos antigos. A versão 7 só pôde ser tratada como vigente porque havia uma referência de estado independente e uma cadeia verificável.
+
+**Decisão técnica proposta.** Recuperar por similaridade para localizar explicações. Para determinar vigência, usar o identificador da decisão, a autoridade do projeto, a revisão esperada e o vínculo com a anterior. Preservar os motivos que existem e reconhecer os ausentes. Um inteiro maior sozinho não resolve revisões concorrentes, datas de efeito futuras ou uma cópia que deixou de receber atualizações.
 
 ## Evolução da revisão crítica
 

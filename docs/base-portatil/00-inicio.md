@@ -1,6 +1,6 @@
 # Base portátil de IA
 
-ID: BPI-000 · Edição documental 1.1.0 · 25/12/2026
+ID: BPI-000 · Edição documental 1.2.0 · 25/12/2026
 
 **Para retomar em dois minutos**, abra [as decisões e seus motivos](17-revisoes.md). Para planejar o sistema, use [os requisitos do diagrama](10-diagrama.md). Para localizar um trecho sem modelo, use [a consulta local](20-consulta.md).
 
@@ -25,6 +25,10 @@ A primeira entrega reúne pesquisa, catálogo e ensaios reproduzíveis. O GitHub
 | Conferir um erro e a tentativa de corrigi-lo | [15 · Contraprova](15-contraprova.md), [16 · Refutação](16-refutacao.md) e [18 · Concorrência](18-concorrencia.md) |
 | Entender o que mudou com a revisão crítica | [17 · Decisões e pareceres](17-revisoes.md) e [19 · Outras 12 perguntas](19-novas-perguntas.md) |
 | Procurar uma expressão em todas as notas | [20 · Consulta offline e validação do catálogo](20-consulta.md) |
+
+## Quando uma resposta pode estar desatualizada
+
+Para responder “qual regra vale hoje?”, encontre a revisão vigente na fonte do projeto. Na [simulação com sete revisões](07-portabilidade.md), os cinco primeiros resultados de busca estavam desatualizados. Para uma decisão concreta que mudou nesta rodada, confira [como verificar um livro conforme a origem](09-aquisicao.md).
 
 ## O que os ensaios mudaram
 

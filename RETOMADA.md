@@ -6,7 +6,8 @@ Finalidade: orientar manutenção e retomada do hub em uma leitura curta.
 
 ## Estado atual
 
-- Edição documental 1.1.0, de 25/12/2026. [Base portátil de IA](docs/base-portatil/00-inicio.md) e [decisões justificadas](docs/base-portatil/17-revisoes.md).
+- Edição documental 1.2.0, de 25/12/2026. [Base portátil de IA](docs/base-portatil/00-inicio.md) e [decisões justificadas](docs/base-portatil/17-revisoes.md).
+- Mudança posterior à primeira publicação do dia · [conferência de livros por origem](docs/base-portatil/09-aquisicao.md) e [ensaio de revisão ausente entre os resultados](docs/base-portatil/07-portabilidade.md). Aplique a decisão vigente e preserve as anteriores como histórico.
 - Próximo uso previsto pelo titular — abrir [os requisitos do diagrama](docs/base-portatil/10-diagrama.md) e selecionar as vistas e testes do sistema em planejamento próprio. A instalação de componentes e as permissões continuam separadas.
 - Ao retomar a manutenção, verificar revisão e comprovantes por destino. A entrada local de uma implantação anterior pode estar defasada. O estado de mídia pertence ao acervo.
 

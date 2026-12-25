@@ -17,6 +17,10 @@ ID: BPI-003 · [Início](00-inicio.md) · [Conferir a resposta](04-verificacao.m
 
 Para uma dúvida sobre conteúdo, consultar o trecho. Para uma ação, revalidar a autoridade e o estado do destino. Uma fonte pode ter alta qualidade para explicar um conceito e nenhuma autoridade para confirmar a situação de uma conta.
 
+### Se a pergunta contiver “agora”, “atual” ou “em vigor”
+
+Identifique primeiro a autoridade e a revisão vigente da decisão. Depois procure a evidência dessa revisão e, se solicitado, o histórico da substituição. Uma passagem antiga pode ser a mais semelhante à pergunta. O [teste com sete revisões](07-portabilidade.md) reproduz esse caso. Na falta da fonte atual, limite a resposta à edição comprovada. Não descarte um registro antigo que explica uma mudança.
+
 ## 2 · Indexar sem perder identidade
 
 1. **Delimitar.** Fixar projeto, finalidade, tipo de dado, permissões atuais, data de referência e idioma. A fonte deve ser permitida antes de ingresso no índice, no cache, nos candidatos e em qualquer consulta externa. Evitar que nomes, contagens ou sugestões revelem outros projetos. Revisar permissão novamente antes de exibir ou usar um trecho.

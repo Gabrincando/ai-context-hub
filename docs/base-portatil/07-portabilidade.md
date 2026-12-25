@@ -60,3 +60,110 @@ Se o GitHub estiver indisponível, identificar a revisão local que pode ser lid
 ## Teste para distinguir memória de acesso real
 
 Em uma cópia descartável, criar duas decisões fictícias e uma razão explícita para a substituição de apenas uma delas. Alterar o número e o texto entre rodadas. Perguntar pelo valor atual, anterior, razão e localizador. Retirar uma razão e repetir. O agente deve reconhecer a lacuna. Depois, impedir o acesso ao corpus e garantir que ele não recite um dado protegido a partir do cache. Avaliar separadamente respostas com acesso, sem acesso e sem modelo. Ainda é um teste de aceitação proposto para outro agente e equipamento.
+
+## Experimento de vigência com dados fictícios
+
+**O que deu errado.** Em sete revisões fictícias, as seis antigas repetiam “janela estável”. A vigente usava “ajuste final”. A pergunta incluía o termo antigo. A [busca textual](20-consulta.md) retornou as linhas 1 a 5. Todas falavam do assunto e nenhuma continha a revisão em vigor. Ampliar o número de trechos ajuda em certas coleções, mas não certifica atualidade.
+
+**Como resolver este caso.** Uma segunda entrada, que representa a fonte de estado autorizada, indicava a revisão 7. O exercício conferiu a sequência inteira e o vínculo entre revisões. Um segundo exemplo reduziu uma janela numérica por um motivo explícito. Na variação sem motivo, o sistema deixou o campo vazio. Na inversão de ordem, o localizador mudou e a decisão se manteve.
+
+| Cópia usada em 25/12/2026 | Exemplo de alteração | Sem justificativa | Busca do termo antigo | Revisão confirmada |
+| --- | --- | --- | --- | --- |
+| Notas locais do Obsidian, edição 1.1.0 | 317 → 314 | Campo ausente | Linhas 1 a 5 | 7 |
+| Edição 1.1.0 restaurada do marco conferido com o GitHub | 782 → 779 | Campo ausente | Linhas 1 a 5 | 7 |
+
+Cada rodada verificou dez critérios programados. Incluem falta da versão esperada, linha repetida, versões de mesmo número com valores diferentes, relação circular e recusa de consulta sem permissão. Os mesmos dez critérios foram repetidos com valores diferentes. A simulação usa uma sequência linear e considera até a duplicata idêntica ambígua. Num projeto real, distinguir a repetição comprovada do mesmo evento de uma disputa entre escritores.
+
+**O que falta.** Os valores fictícios existiram em memória. O programa não lê chats nem o estado externo de um projeto. A fonte que informa o número esperado foi simulada. O teste de revogação confere uma condição local antes da leitura, sem validar um serviço de identidade. Não há modelo nessa etapa. A troca de equipamento, a execução em processos com autorizações físicas distintas e o julgamento de outro agente continuam pendentes.
+
+### Como reproduzir
+
+1. Use uma cópia verificada desta coleção como diretório de trabalho. Obtenha o programa da [consulta](20-consulta.md) e confira o hash indicado ali.
+2. Revise o bloco abaixo e salve-o em `troca.py` ao lado de `consulta.py`, fora da coleção. Use UTF-8, quebras LF e uma no final. O SHA-256 do bloco é `5c54e5e0df8db451f765cd94d7011ed36035a2670e5b1a8c197b320f7312c4d7`.
+3. No diretório das notas, execute o comando abaixo com o caminho real do programa. Escolha um número com três algarismos para cada rodada. O programa verifica as 21 notas e cria os casos apenas em memória. Confira o valor anterior, o novo, a razão, a linha, a ausência de motivo no controle e a sétima versão. Uma divergência interrompe o ensaio.
+
+```powershell
+python -I -B -S -X utf8 ../ensaio/troca.py 317
+```
+
+```python
+"""Decisões fictícias em memória. Leitura limitada ao catálogo, às notas e ao programa verificado."""
+import hashlib, importlib.util, json, re, sys
+from pathlib import Path
+
+arq=Path(__file__).resolve().with_name("consulta.py")
+h="e5ba9d2628fe838ceaaee61f9897880f9faead66f15ae1019fa6e48728df30b5"
+if arq.is_symlink() or arq.resolve()!=arq or hashlib.sha256(arq.read_bytes()).hexdigest()!=h:
+    raise SystemExit("Verificar o programa da consulta")
+spec=importlib.util.spec_from_file_location("consulta",arq)
+busca=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(busca)
+corpus=busca.carregar(Path.cwd().resolve())
+nome="exemplo-ficticio.md"
+rota=re.compile(r"VentoAzul R(\d+) / anterior R(\d+) / janela (\d+) / motivo (.+)")
+def linha(r,ant,valor,motivo):
+    return f"VentoAzul R{r} / anterior R{ant} / janela {valor} / motivo {motivo}"
+
+def resolver(permissao,registros,ponta):
+    if not permissao:
+        return "sem acesso"
+    # Para uma decisão, exigir a trilha integral prevista por uma fonte de estado.
+    # Não aceitar um fragmento entre os cinco mais parecidos como prova de atualidade.
+    historico={}
+    for arquivo,n,_,t,_ in registros:
+        if arquivo!=nome or not t.startswith("VentoAzul "):
+            continue
+        m=rota.fullmatch(t)
+        if not m:
+            return "formato incerto"
+        r,ant,v=map(int,m.groups()[:3])
+        if r in historico:
+            return "conflito"
+        historico[r]=(ant,v,None if m[4]=="?" else m[4],n)
+    if not historico:
+        return "sem prova"
+    if set(historico)!=set(range(1,ponta+1)) or any(k-1!=v[0] for k,v in historico.items()):
+        return "reconciliar"
+    ant,v,porque,n=historico[ponta]
+    return {"vigente":v,"anterior":historico[ant][1] if ant else None,"motivo":porque,
+            "evidencia":[nome,ponta,n],"linha_anterior":historico[ant][3] if ant else None}
+
+def simular(valor):
+    # O mesmo identificador com números diferentes simula duas cópias descartáveis.
+    def dados(textos):
+        return list(busca.passagens(nome,"\n".join(textos)))
+    motivo="cabem menos itens na memória"
+    velha=linha(1,0,valor,"levantamento inicial")
+    nova=linha(2,1,valor-3,motivo)
+    lote=dados([velha,nova])
+    r=resolver(True,lote,2)
+    inv=resolver(True,dados([nova,velha]),2)
+    sem=resolver(True,dados([velha,linha(2,1,valor-3,"?")]),2)
+    sete=dados([linha(i,i-1,valor+i,"janela estável" if i<7 else "ajuste final")
+                for i in range(1,8)])
+    topo=busca.buscar(corpus+sete,"VentoAzul janela estável")
+    antigas=[v[4] for v in topo if v[3]==nome]
+    atual=resolver(True,sete,7)
+    provas={
+        "vigente_e_justificativa":r=={"vigente":valor-3,"anterior":valor,"motivo":motivo,
+            "evidencia":[nome,2,2],"linha_anterior":1},
+        "ordem_invertida":inv==dict(r,evidencia=[nome,2,1],linha_anterior=2),
+        "sem_motivo":sem==dict(r,motivo=None),
+        "ausencia":resolver(True,[],2)=="sem prova",
+        "versao_faltante":resolver(True,lote[:1],2)=="reconciliar",
+        "duas_versoes_iguais":resolver(True,lote+lote[1:],2)=="conflito",
+        "mesma_versao_outro_valor":resolver(True,lote+dados([linha(2,1,valor+4,"outro")]),2)=="conflito",
+        "referencia_circular":resolver(True,dados([velha,linha(2,2,valor,"?")]),2)=="reconciliar",
+        "revogacao":resolver(False,None,2)=="sem acesso",
+        "sem_confiar_no_topo":len(antigas)==5 and 7 not in antigas and atual["vigente"]==valor+7
+    }
+    if not all(provas.values()):
+        raise AssertionError([k for k,v in provas.items() if not v])
+    return {"criterios":len(provas),"decisao":r,"sem_motivo":sem["motivo"],"linhas_top5":antigas,
+            "revisao_confirmada":atual["evidencia"]}
+
+if __name__=="__main__":
+    if len(sys.argv)!=2 or not re.fullmatch(r"[1-9]\d{2}",sys.argv[1]):
+        raise SystemExit("Forneça um inteiro de três algarismos")
+    print(json.dumps(simular(int(sys.argv[1])),ensure_ascii=False))
+```

@@ -1,6 +1,12 @@
 # Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1 e 1.1.0. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1, 1.1.0 e 1.2.0. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+
+## Recuperação e conferência de vigência em 25/12/2026
+
+A edição 1.1.0 foi relida no GitHub privado. Os 94 arquivos restaurados em diretório vazio corresponderam ao recibo da revisão. O verificador conferiu 1.603 links locais no conjunto restaurado. As 21 notas e o catálogo corresponderam à cópia do Obsidian. Doze consultas deram o mesmo primeiro resultado nos dois diretórios, incluindo uma sem correspondência. As classificações das duas séries e o controle com SQLite foram reproduzidos. Os tempos de construção e consulta variaram.
+
+O [ensaio de vigência](../docs/base-portatil/07-portabilidade.md) aplicou dez critérios a dados fictícios diferentes sobre cada uma das duas bases. A versão válida ficou de fora dos cinco itens mais bem classificados. Foi possível resolver o caso a partir de uma revisão esperada fornecida separadamente. Esse teste revela uma condição do método. Não mede a capacidade de um agente sem histórico, nem a disponibilidade de uma autoridade externa real.
 
 ## Evidência técnica complementar de 25/12/2026
 

@@ -10,11 +10,13 @@ O Obsidian contém um guia de acesso e links. O protocolo global do Codex conté
 
 A versão documental 1.0.1 registra a correção do ambiente de teste; o protocolo global continua na versão aprovada 1.0.0, pois seus sete passos não mudaram. No ensaio CLI Windows, o processo seleciona explicitamente o sandbox já provisionado quando ignora config.toml. A leitura usa cmdlets padrão e transporte JSON com escapes Unicode para preservar acentos; essa representação não executa conteúdo nem altera o arquivo. Detalhes e limites ficam no [diagnóstico](../evolucao/debug-cli-2026-12-03.md), não nas regras pessoais permanentes.
 
-## Coleção técnica da revisão 1.1.0
+## Coleção técnica da revisão 1.2.0
 
 A [coleção portátil](base-portatil/00-inicio.md) usa 21 notas Markdown com identificadores BPI e [inventário de bytes e hashes](base-portatil/catalogo.json). O mestre incorpora a entrada da coleção e referencia os anexos por caminho. O exemplo de consulta funciona com a pasta completa em um destino autorizado. Mudanças nas notas exigem revalidar o catálogo e os testes afetados. Manter os ensaios congelados com a versão de suas entradas.
 
 O Obsidian recebe a mesma coleção para consulta, preservando sua navegação manual. GitHub continua oficial para o método. Credenciais, livros, autorizações e detalhes operacionais de recebimento não entram na coleção. O projeto de origem guarda os comprovantes por destino. O [roteiro de portabilidade](base-portatil/07-portabilidade.md) distingue leitura, recuperação de índice e assistência opcional. O protocolo global e as permissões de ferramentas não mudaram nesta revisão.
+
+O índice produz candidatos. Para decisões que mudam no tempo, o projeto designa uma fonte de estado que informa qual revisão consultar. Se a cópia conhecida estiver atrasada, conservar a data e apontar a lacuna. A política de conferência de um arquivo acompanha sua procedência, qualquer que seja o conector. [Decisões D06 e D08](base-portatil/17-revisoes.md).
 
 ## Oito áreas
 
