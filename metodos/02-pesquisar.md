@@ -90,6 +90,10 @@ O projeto fictício **Farol** pesquisa se o aplicativo **Caderno Azul** exporta 
 
 Se o pedido mudar para preservar também vínculos entre notas, atualizar a pergunta e reabrir somente a parte afetada. Se o material fornecido for uma planilha de referência, não chamá-la de arquivo importável sem especificação do formato e validação no destino.
 
+## Pesquisa com uma base reconstruível
+
+Na pesquisa técnica de 25/12/2026, o titular pediu precisão recuperável mesmo com mudança de agente ou ambiente. Preserve o enunciado original e as condições. Registre se houve leitura da passagem, inspeção de metadados ou acesso indisponível. Diferencie recuperar a fonte, provar o dado e explicar o motivo de uma mudança. A [rota de busca](../docs/base-portatil/03-busca.md) e [checagem](../docs/base-portatil/04-verificacao.md) descrevem opções e limites. Resultados de desempenho valem para a amostra medida.
+
 ## Fontes, limites e continuidade
 
 [F03](../fontes/F03.md) relaciona confiabilidade e adequação ao uso; [F06](../fontes/F06.md) contém orientação explícita de pesquisa técnica no projeto de áudio; [F10](../fontes/F10.md) informa preservação da pergunta e classificação da evidência. [F09](../fontes/F09.md) formaliza o método transversal. Os temas particulares dessas fontes não são regras universais. Continuar em [M03](03-comparar.md) quando houver alternativas ou [M04](04-decidir.md) quando a escolha estiver madura.

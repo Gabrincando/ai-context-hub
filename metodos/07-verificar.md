@@ -82,6 +82,10 @@ No projeto fictício **Farol**, um pacote contém manual Markdown, PDF e tabela 
 
 Se o aplicativo aceitar o arquivo e mostrar os valores esperados, a conclusão pode avançar para importação testada naquela versão. Ainda não prova que todas as versões aceitam o formato. Do mesmo modo, um arquivo presente na pasta sincronizada localmente não demonstra que o serviço remoto recebeu a versão. Verifique o destino se essa afirmação fizer parte da entrega.
 
+## Conferência de respostas e de efeitos
+
+Para uma alegação, confira escopo, condição, versão, negação e o que a prova não cobre. Para uma ação, distinga tentativas, resultado no destino e comprovante. Uma consulta que não encontra o efeito pode ser inconclusiva. Ver [exemplos de contraprova](../docs/base-portatil/16-refutacao.md) e [concorrência](../docs/base-portatil/18-concorrencia.md). São ensaios da revisão técnica de 25/12/2026 e preservam os limites da simulação.
+
 ## Fontes, limites e continuidade
 
 [F04](../fontes/F04.md) informa cobertura, hierarquia e limites de backup; [F06](../fontes/F06.md) contém distinções entre cálculo e funcionamento real, formuladas pelo assistente no contexto de áudio. [F03](../fontes/F03.md) informa adequação e confiabilidade. O procedimento transversal é aprovado em [F09](../fontes/F09.md). Próximos métodos: [M08](08-documentar.md) para registrar o resultado e [M10](10-encerrar.md) quando a entrega estiver pronta.

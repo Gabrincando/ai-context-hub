@@ -45,6 +45,10 @@ Os dez cenários estão em [Aceitação do método](../exemplos/07-aceitacao.md)
 
 [M10 encerrar](../metodos/10-encerrar.md) formaliza o fechamento a partir dos padrões de registro, documentação e continuidade de E02, E04 e E08. É uma composição proposta no método atual; não foi encontrada uma única mensagem do corpus impondo literalmente todos os campos de encerramento.
 
+## Complemento de 25/12/2026
+
+A [revisão de pesquisa e continuidade](../docs/base-portatil/17-revisoes.md) documenta as orientações posteriores sobre fila, separação de projetos, prazo ou meta, publicação em dois destinos e atualização da mesma ideia. Ligação aos métodos M02, M05, M06 e M07. As leituras BPI-012/E01 a BPI-012/E30 têm numeração local à coleção técnica. A matriz histórica E01–E24, o manifesto original F01–F12 e os totais do levantamento de 03/12/2026 permanecem intactos.
+
 ## Regras de manutenção
 
 - Mudou um procedimento: conferir suas linhas de evidência e os testes associados.

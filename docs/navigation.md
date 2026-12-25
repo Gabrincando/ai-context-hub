@@ -1,6 +1,6 @@
 # Navegação — ai-context-hub
 
-ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Estado: versão 1.0.1; comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
+ID: NAV-001 · Finalidade: escolher a leitura suficiente. Escopo: método pessoal e manutenção do hub. Versão documental 1.1.0, com comprovações em [validação](../evolucao/validacao.md). Origem: [F09](../fontes/F09.md).
 
 ## Comece pelo que precisa fazer
 
@@ -15,6 +15,10 @@ Leia o [início comum](../nucleo/inicio.md). Para continuar a construção ou ma
 | Executar e conferir | [M06 executar](../metodos/06-executar.md), [M07 verificar](../metodos/07-verificar.md), ficha ativa | Domínio pertinente |
 | Consolidar ou entregar | [M08 documentar](../metodos/08-documentar.md), [M10 encerrar](../metodos/10-encerrar.md) | [Modelo de entrega](../templates/entrega.md) |
 | Retomar ou reconciliar interrupção | [M09 retomar](../metodos/09-retomar.md), cartão e última evidência | [Recuperação](../evolucao/manutencao.md) |
+
+## Pesquisa e continuidade com IA
+
+Abra a [base portátil](base-portatil/00-inicio.md) pela pergunta em andamento. [Decisões e motivos](base-portatil/17-revisoes.md) distinguem orientação explícita, hipótese e resultado de teste. Para outra máquina, entre pela [reconstrução](base-portatil/07-portabilidade.md). Para busca e validação, consulte [o índice local](base-portatil/20-consulta.md). Os códigos de leitura se qualificam pelo documento, por exemplo BPI-012/E11.
 
 ## Escolha um domínio
 

@@ -1,6 +1,12 @@
 # Registro de validação
 
-ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo: edições 1.0.0 e 1.0.1. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+ID: EVO-005 · Finalidade: distinguir controles previstos e resultados observados. Escopo das edições 1.0.0, 1.0.1 e 1.1.0. Estado: biblioteca e integrações verificadas; aceite da leitura pelo CLI concluído. Origem: plano [F09](../fontes/F09.md) e continuação autorizada em 03/12/2026.
+
+## Evidência técnica complementar de 25/12/2026
+
+A [série de desenvolvimento](../docs/base-portatil/11-ensaio.md) avaliou 30 fichas e 24 consultas. A [segunda série](../docs/base-portatil/19-novas-perguntas.md) usou 12 novas perguntas de verificação. A [troca de mecanismo](../docs/base-portatil/15-contraprova.md) preservou o primeiro resultado nos 24 casos, inclusive onde estava errado. A [refutação](../docs/base-portatil/16-refutacao.md) e a [concorrência local](../docs/base-portatil/18-concorrencia.md) mediram condições textuais, pausas e reconciliação. O [catálogo](../docs/base-portatil/catalogo.json) permite comparar as 21 notas. Esses controles não demonstram migração física, acesso universal, execução contínua ou segurança de mídia.
+
+## Registro das edições iniciais
 
 Os cenários estão definidos em [AC01–AC10](../exemplos/07-aceitacao.md). A definição de um teste não significa que ele foi executado. Resultados desta implantação serão registrados aqui após cada controle; recibos com revisão remota e hashes ficam fora do commit para evitar autorreferência.
 

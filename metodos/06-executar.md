@@ -87,6 +87,12 @@ No projeto fictício **Farol**, existe autorização para publicar um guia em um
 
 Em uma correção local de uma palavra, basta conferir a linha antes e depois. Em importação, é necessário provar que o formato foi aceito e que o conteúdo esperado chegou ao aplicativo. Uma tabela com parâmetros pode ser referência útil e ainda não ser um arquivo importável.
 
+## Persistência com controle do titular
+
+Orientação de 25/12/2026 para trabalho prolongado no ecossistema. Registre o prazo ou a meta verificável, os limites e a próxima ação. Ao estagnar, procure uma estratégia diferente e autorizada. Preserve a fila e prossiga nas frentes independentes. Antes de repetir um efeito incerto, confira permissão, destino, possibilidade de sincronização e registro anterior. Uma parte bloqueada aguarda o evento que a libera. Um pedido sem prazo não concede permissão permanente ou orçamento ilimitado.
+
+O [contrato de operação](../docs/base-portatil/05-operacao.md) distingue comportamento pretendido e implantação. Para mídia prevalece o fluxo vigente do acervo. A [rota de recebimento](../docs/base-portatil/09-aquisicao.md) descreve o alcance específico da rodada, sem habilitar ferramentas.
+
 ## Fontes, limites e continuidade
 
 [F04](../fontes/F04.md) informa cuidados com estado, cobertura e recuperação; [F06](../fontes/F06.md) evidencia o pedido por aplicação de arquivos e a dificuldade concreta de interface. Os controles proporcionais e a distinção de autorização atual são formalizados em [F09](../fontes/F09.md). Nenhuma autorização histórica dessas fontes é transferida. Próximos métodos: [M07](07-verificar.md) e [M08](08-documentar.md); após interrupção, [M09](09-retomar.md).

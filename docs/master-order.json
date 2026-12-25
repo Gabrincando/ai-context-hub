@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "chapters": [
     {
       "id": "entrada",
@@ -10,6 +10,11 @@
       "id": "navegacao",
       "path": "docs/navigation.md",
       "title": "Navegação"
+    },
+    {
+      "id": "base-portatil",
+      "path": "docs/base-portatil/00-inicio.md",
+      "title": "Base portátil de IA"
     },
     {
       "id": "inicio",

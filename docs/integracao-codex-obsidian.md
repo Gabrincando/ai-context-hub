@@ -24,6 +24,10 @@ O guia fica na organização do cofre e contém links para navegação, mestre, 
 
 Ao atualizar o guia: confirme o vault ativo, leia sua navegação e o alvo, registre hashes e cópias dos arquivos afetados, aplique a alteração mínima, confira links e UTF-8, e simule rollback com conferência de hash. Não reestruture o vault para acomodar o hub. Uma verificação local não comprova sincronização remota nem backup integral do cofre.
 
+## Coleção portátil de 25/12/2026
+
+A orientação para manter esta [base técnica](base-portatil/00-inicio.md) completa em ambos os ambientes vale para a coleção aprovada. O caminho do repositório é `docs/base-portatil/`. A cópia do cofre fica em `Organização_Vault/Base portátil de IA/`, acessível pelo guia existente. Conferir a revisão anterior, atualizar as notas como conjunto, validar [o catálogo](base-portatil/catalogo.json) e reler cada destino. Registrar os comprovantes fora da edição gerada. Uma pasta de navegação de implantação anterior pode continuar apontando para outra revisão. A publicação não reconfigura o Codex nem comprova sincronização remota.
+
 ## Protocolo de divergência
 
 Se houver conflito entre versões, identifique a revisão do GitHub e a data da cópia local. Preserve alterações ainda não publicadas. Para fatos de um projeto, consulte sua própria fonte de estado; o hub fornece método. Para uma orientação atual do usuário, respeite seu alcance e incorpore a mudança ao capítulo correspondente. Para inferência, mantenha proposta. Nunca use um procedimento histórico como nova autorização para instalar, migrar, publicar ou enviar mensagens.

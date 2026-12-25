@@ -1,0 +1,155 @@
+{
+  "formato": 1,
+  "edicao": "1.1.0",
+  "data": "2026-12-25",
+  "entrada": "00-inicio.md",
+  "notas": [
+    {
+      "id": "BPI-000",
+      "arquivo": "00-inicio.md",
+      "titulo": "Base portátil de IA",
+      "bytes": 3693,
+      "sha256": "c5438720769f90e9a0940602b3dd6e61603f16712132b0ad48af767964c6e80b"
+    },
+    {
+      "id": "BPI-001",
+      "arquivo": "01-fontes-do-pedido.md",
+      "titulo": "O que as fontes indicadas sustentam",
+      "bytes": 10349,
+      "sha256": "ee68c44e1b5aee11f69fc6275bfeba0f995cfd18474b3078955d0698015c2834"
+    },
+    {
+      "id": "BPI-002",
+      "arquivo": "02-evidencias.md",
+      "titulo": "Checagem das recomendações atribuídas ao Google",
+      "bytes": 9214,
+      "sha256": "ba720c0ca20367aaf5ff7e41b000afe877848787ff887f066e18e280aef1fc17"
+    },
+    {
+      "id": "BPI-003",
+      "arquivo": "03-busca.md",
+      "titulo": "Como encontrar a prova certa",
+      "bytes": 10934,
+      "sha256": "16e389059c5d8f7af45e4b2af1a12140a9224abfaf3f4ce94344a96f88bc34c7"
+    },
+    {
+      "id": "BPI-004",
+      "arquivo": "04-verificacao.md",
+      "titulo": "Antes de responder, o que me faria mudar de conclusão?",
+      "bytes": 8783,
+      "sha256": "07bb0269626b9e14c9b2763c87c1736f74fa3f3094d03a6a50a95f2f4bb3a6e2"
+    },
+    {
+      "id": "BPI-005",
+      "arquivo": "05-operacao.md",
+      "titulo": "Trabalho por prazo ou até a meta",
+      "bytes": 9860,
+      "sha256": "7c2d88a5091d297221c5495b79c91312df56e8195ad0eb24bce8de8737969188"
+    },
+    {
+      "id": "BPI-006",
+      "arquivo": "06-projetos.md",
+      "titulo": "Uma entrada curta para cada projeto",
+      "bytes": 8147,
+      "sha256": "1185c47aef03d68b8f01f96898a1a6eeb03a11b6d4b6a0235ed1284353a426cd"
+    },
+    {
+      "id": "BPI-007",
+      "arquivo": "07-portabilidade.md",
+      "titulo": "Retomar em outra máquina ou com outro agente",
+      "bytes": 9387,
+      "sha256": "51ae73edbbaa92e61f61a4059c929cdfdede1cbbf80d579629bc014177ec0089"
+    },
+    {
+      "id": "BPI-008",
+      "arquivo": "08-livros.md",
+      "titulo": "Biblioteca técnica por problema",
+      "bytes": 13067,
+      "sha256": "9bdae861bc0ef462179eb26106915ff58f61537c916ba784f8240fa9ba9f39d5"
+    },
+    {
+      "id": "BPI-009",
+      "arquivo": "09-aquisicao.md",
+      "titulo": "Selecionar a edição e controlar o recebimento",
+      "bytes": 10103,
+      "sha256": "53b3b04dee573d18c89f6eb6495ed29c9b9885b6e044621fad1fbd5caab48767"
+    },
+    {
+      "id": "BPI-010",
+      "arquivo": "10-diagrama.md",
+      "titulo": "Requisitos para desenhar o sistema do zero",
+      "bytes": 11518,
+      "sha256": "c912948660c3fccfc46503feca37d9c4166ef4297daa7378517240667b758da0"
+    },
+    {
+      "id": "BPI-011",
+      "arquivo": "11-ensaio.md",
+      "titulo": "O que mudou quando trocamos a busca",
+      "bytes": 8820,
+      "sha256": "3834ba2c153bdab5359afb80bb0fc00b44c1195f1f9c35e57acfabed916f732c"
+    },
+    {
+      "id": "BPI-012",
+      "arquivo": "12-colecao.md",
+      "titulo": "Leituras técnicas para tomar decisões",
+      "bytes": 16336,
+      "sha256": "5324014739c7fac0ef2e1d7b8ac0ab262ddca6d268885cfa1ad5e8113b981788"
+    },
+    {
+      "id": "BPI-013",
+      "arquivo": "13-casos.md",
+      "titulo": "Perguntas e gabaritos do ensaio",
+      "bytes": 10670,
+      "sha256": "c76b2f18e1e7d58d085c7c54f02a6cff2487626c1a5870fe4a2216292fcc4bd6"
+    },
+    {
+      "id": "BPI-014",
+      "arquivo": "14-reproduzir.md",
+      "titulo": "Como reconstruir e conferir o ensaio",
+      "bytes": 14209,
+      "sha256": "cc427ca932cbfe8169417cfed51cdedc5c9e228456b8485ebb46cd5efff90c5b"
+    },
+    {
+      "id": "BPI-015",
+      "arquivo": "15-contraprova.md",
+      "titulo": "Onde o primeiro ensaio falha",
+      "bytes": 5914,
+      "sha256": "f67fcd7c70b5ef8d596b8de36ed89c968294828736cabe979cd8d51843653428"
+    },
+    {
+      "id": "BPI-016",
+      "arquivo": "16-refutacao.md",
+      "titulo": "O texto muda a resposta? O efeito acontece duas vezes?",
+      "bytes": 12686,
+      "sha256": "b115a8b9ca1236bb44c0761d3e997941a722ea5ec81f59df9aeadeb6b5d67f9f"
+    },
+    {
+      "id": "BPI-017",
+      "arquivo": "17-revisoes.md",
+      "titulo": "Decisões e pareceres com histórico",
+      "bytes": 8016,
+      "sha256": "91ba70be80f06fdcf70b507bfd2b617e6b0029b7acb54c0d3337e4172332844d"
+    },
+    {
+      "id": "BPI-018",
+      "arquivo": "18-concorrencia.md",
+      "titulo": "Quando dois agentes veem o mesmo recibo ausente",
+      "bytes": 11498,
+      "sha256": "3d346633cdb60b008b33bb994c86e240b82b0a2a6740f5a513df0910f351744a"
+    },
+    {
+      "id": "BPI-019",
+      "arquivo": "19-novas-perguntas.md",
+      "titulo": "Como o índice se saiu com perguntas de outros autores",
+      "bytes": 9685,
+      "sha256": "5af531032f06e30b452b3d122a94ce87d109c141b0893a0f4d240855f1808e1a"
+    },
+    {
+      "id": "BPI-020",
+      "arquivo": "20-consulta.md",
+      "titulo": "Procurar nas 21 notas sem rede",
+      "bytes": 7904,
+      "sha256": "ec034a37ffe7b57a5071bf78df360054fabeaa8d22d96bb698801f64a979c50f"
+    }
+  ]
+}

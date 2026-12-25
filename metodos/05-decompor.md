@@ -83,6 +83,12 @@ No projeto fictício **Farol**, a tarefa é entregar um manual de início em Mar
 
 Se o gerador falhar, o capítulo Markdown continua válido. O plano não pede reescrever tudo. Se uma página do PDF cortar uma tabela, corrigir a apresentação e verificar a parte afetada. Se o usuário pedir somente corrigir uma frase, uma ficha extensa não é necessária: edição e conferência proporcional bastam.
 
+## Mensagens novas e frentes paralelas
+
+Por orientação explícita de 25/12/2026, preserve a tarefa em andamento quando chegar um complemento. Coloque-o na fila e retorne a ele na etapa pertinente. Responda a um pedido de andamento e continue. Um redirecionamento claro muda a tarefa. Pausas, revogações e cancelamentos se aplicam de imediato ao que afetarem.
+
+Na organização adaptativa do ecossistema, abra frentes temporárias reversíveis dentro da autorização. Confira se já existe um projeto responsável. Um projeto independente ou alteração permanente de acesso, estrutura ou responsabilidade requer proposta e aprovação. Ver [critérios de separação](../docs/base-portatil/06-projetos.md) e [origem da decisão](../docs/base-portatil/17-revisoes.md).
+
 ## Fontes, limites e continuidade
 
 [F01](../fontes/F01.md) e [F02](../fontes/F02.md) informam documentação completa, passos atômicos e uso por executor menor; [F12](../fontes/F12.md) informa microtarefas e retomada. [F06](../fontes/F06.md) mostra a diferença prática entre valores de referência e artefatos aplicáveis. A estrutura desta ficha é formalização atual em [F09](../fontes/F09.md), não transcrição literal de todas as fontes. Próximo método: [M06](06-executar.md).

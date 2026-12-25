@@ -6,6 +6,8 @@ Biblioteca privada do método de pesquisa, organização e execução de Gabrinc
 
 **Comece por [navegação](docs/navigation.md), [cartão de retomada](RETOMADA.md) e [início comum](nucleo/inicio.md).** Para leitura extensa, use o [mestre completo](PLANO-MESTRE.md). Os capítulos são a fonte editável; o mestre é uma edição gerada.
 
+**[Base portátil de IA](docs/base-portatil/00-inicio.md)** · Consulta por evidência, projetos paralelos, retomada, referências técnicas, recuperação do índice e requisitos para mudar de ambiente. O conjunto de 25/12/2026 tem uma entrada curta e 20 notas de apoio.
+
 ## Quando usar
 
 - Um projeto começa: definir objetivo, critérios e estado antes de selecionar um procedimento.
@@ -40,6 +42,6 @@ O modo `build` escreve apenas `PLANO-MESTRE.md`. `check` não altera capítulos.
 
 ## Fonte oficial e limites
 
-Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente: **1.0.1**, sucessora da edição inicial 1.0.0. Data editorial: **03/12/2026**. A correção do ensaio de leitura está no [diagnóstico do CLI](evolucao/debug-cli-2026-12-03.md).
+Fonte oficial após publicação: [Gabrincando/ai-context-hub](https://github.com/Gabrincando/ai-context-hub). Idioma editorial: português. Versão documental vigente **1.1.0**, de **25/12/2026**, sucessora da edição 1.0.1. A correção do ensaio de leitura está no [diagnóstico do CLI](evolucao/debug-cli-2026-12-03.md).
 
 As adaptações funcionais foram selecionadas para este repositório; detalhes pessoais sensíveis permanecem nas fontes. A publicação do método não torna disponíveis anexos privados nem concede permissões a outros projetos. Os cadastros de [ecossistema](projetos/ecossistema-ia.md) e [Shopify](projetos/shopify.md) apontam para suas fontes de estado, sem duplicá-las.
